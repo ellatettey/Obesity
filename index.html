@@ -44,4 +44,51 @@
 </head>
 <body>
 
+// Color
+$brown: #2b2520;
+$green: #39dbc2;
+$pink: #f41fbf;
+$yellow: #ffed28;
+$purple: #b028ff;
+$blue: #49A7FF;
+$red: #ff3838;
+$orange: #db7953;
 
+// Font
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rancho&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Molle:ital@1&display=swap');
+
+
+// Size
+$extra-large: 110px;
+$large: 84px;
+
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+
+@mixin center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: $brown;
+  @include center;
+}
+
+.container {
+  
+  * {
+    margin: 20px 0;
+  }
+  comic-text<div class='container'>
+    <div class='cyber-text'>INVESTIGATION IN OBESITY</div>

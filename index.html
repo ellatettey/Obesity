@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A GLOBAL INVESTIGATION INTO OBESITY</title>
+
+<style>
+<div class='stripe-text'>quick turnover</div>
+  .stripe-text {
+    position: relative;
+    $random-text: 'quick turnover';
+    $stroke-width: $extra-large * 0.05;
+     font-size: $extra-large;
+     text-transform: uppercase;
+    font-weight: 900;
+    font-family: 'Catamaran', sans-serif;
+    font-style: italic;
+    &:after {
+      position: absolute;
+      left: 0;
+      content: $random-text;
+      $stripe-size: 20px;
+      background: -webkit-repeating-linear-gradient(
+        135deg,
+        $pink,
+        $pink $stripe-size,
+        $yellow $stripe-size,
+        $yellow $stripe-size * 2,
+        $purple $stripe-size * 2,
+        $purple $stripe-size * 3,
+        $green $stripe-size * 3,
+        $green $stripe-size * 4
+      );
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      -webkit-text-stroke-width: $stroke-width;
+      -webkit-text-stroke-color: white;
+    }
+    &:before {
+      z-index: -1;
+      position: absolute;
+      content: $random-text;
+      color: $pink;
+      top: 0px;
+      left: 0px;
+      $x: 5px;
+      $y: 0px;
+      $step: 1px;
+      text-shadow: $x $y $pink,
+                   $x + $step $y + $step $pink,
+                   $x + $step * 2 $y + $step * 2 $pink,
+                   $x + $step * 3 $y + $step * 3 $pink,
+                   $x + $step * 4 $y + $step * 4 $pink,
+                   $x + $step * 5 $y + $step * 5 $pink,
+                   $x + $step * 6 $y + $step * 6 $pink,
+                   $x + $step * 7 $y + $step * 7 $pink,
+                   $x + $step * 8 $y + $step * 8 $pink,
+                   $x + $step * 9 $y + $step * 9 $pink,
+                   $x + $step * 10 $y + $step * 10 $pink,
+    }
+  }
+
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  color: white;
+  font-size: 16px;
+  z-index: 2;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 38px;
+  }
+
+  .hero-overlay h2 {
+    font-size: 23px;
+  }
+}
+
+/* Main article container */
+.main-content {
+  background-color: #C9EDF2;
+  max-width: 1100px;
+  width: calc(100% - 40px);
+  margin: 0 auto;
+  padding: 30px;
+  box-sizing: border-box;
+  font-size: 20px;
+  text-align: center;
+}
+
+.main-content p {
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Embedded software */
+.embed-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.embed-container iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  margin: auto;
+}
+
+/* Flourish */
+.flourish-embed {
+  width: 60%;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+/* Datawrapper */
+.datawrapper-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.datawrapper-container iframe {
+  display: block;
+  width: 100%;
+}
+
+/* Mobile adjustments */
+@media (max-width: 900px) {
+  .top-bar h1 {
+    font-size: 32px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+<section class="hero">
+
+  <div class="hero-overlay">
+    <h1>ARE YOU FULL YET?</h1>
+    <h2>A Global Investigation into Obesity</h2>
+  </div>
+
+  <div class="scroll-indicator">
+    ↓ SCROLL FOR MORE
+  </div>
+
+</section>
+<body>
+
+<div class="main-content">
+
+  <p>
+  INTRODUCTION HERE
+  </p>
+  
+  <!-- Knightlab StoryMap -->
+  <div class="embed-container">
+    <iframe
+      src="https://uploads.knightlab.com/storymapjs/9793fe36883d807e86f2bd657f29703c/ella-tettey-journalism/index.html"
+      height="800"
+      title="Women in Mountaineering StoryMap">
+    </iframe>
+  </div>
+
+  <p>These ladies overcame hardships not purely due to their sex and an absence of belief from men that these peaks would be physically impossible to such women, but they were subject to more impractical clothing than the men. Below, you can see a side-by-side comparison of Henriette D’Angeville in 1818, and Margarita Monero in 2025. D’Angeville is the second women to have summited Mont Blanc, unwilling to sacrifice style during the expedition, she committed herself to wearing a 7kg petticoat over her woollen men’s pantaloons, topped with a feather boa. This was a common occurrence with the pioneers, as Lucy Walker, the first lady to summit the Matterhorn, favoured her long white dress in her ascent up the mountain due to societal expectations. As you can see, D’Angeville’s ‘ice axe’ is closely related to a sphere rather than today’s axes that typically weigh no more than a kilogram (Monero’s ice axe is most likely strapped to her backpack in the photo). All of these additional layers would have approximately added an extra 10-12kg of equipment, whereas in today’s mountaineering gear, female and male equipment doesn’t hugely differ and is curated to be as lightweight as possible. </p>
+
+  <!-- Flourish Photo Slider -->
+  <div class="flourish-embed flourish-photo-slider"
+       data-src="visualisation/31091411">
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+    <noscript>
+      <img
+        src="https://public.flourish.studio/visualisation/31091411/thumbnail"
+        width="60%"
+        alt="Photo slider visualisation">
+    </noscript>
+  </div>
+
+  <p>
+  Now over 50 years since Junko Tabei’s summit on Mount Everest, we are witnessing an increasing number of tourists up the deadly mountain. There is no doubt that the mountain has controversially been commercialised beyond anything imaginable, with several hundred successful summits annually. With an increase of men and women attempting their mountaineering dream, a decreasing ratio of men to women mountaineers on Everest would be expected. Unfortunately, with data sourced from the Himalayan Database, though there is an increase in female summits recorded, the ratio seems to be ever-increasing rather than shortening.
+  </p>
+
+  <!-- Datawrapper Chart -->
+  <div class="datawrapper-container">
+    <iframe
+      title="Total Number of Male and Female Successful Summits on Mount Everest"
+      aria-label="Small multiple pie chart"
+      src="https://datawrapper.dwcdn.net/kwBjP/1/"
+      scrolling="no"
+      height="376"
+      frameborder="0"
+      style="border:none;"
+      data-external="1">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -3,92 +3,180 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>P3471 Work Space</title> 
+
+<title>Women Hold Up Half the Sky: Female Pioneers in the World of Mountaineering</title>
+
 <style>
-  body {
-    background-color: #f3fce3; /* Side margins-adjust as needed */
-    margin: 0;
-    font-family: sans-serif;
-  }
+/* Full-screen opening image */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-image: url('./image/bisesh-gurung-DWZtqyxYU4s-unsplash-1-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-colour: #C9EDF2;
 
-  .top-bar {
-    width: 100%;
-    background-color: #d17008; /* Adjsut as needed */
-    color: #ffffff;            /* White background */
-    padding: 50px;
-    box-sizing: border-box;
-    text-align: center;
-  }
-
-  .top-bar h1 {
-    font-size: 22px;
-    margin: 0;
-    font-weight: 500;
-  }
-
-  .main-content {
-    background-color: #ffffff; /* White background  */
-    margin: 0 250px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
-    padding: 30px;
-    box-sizing: border-box;
-  }
-
-  @media (max-width: 900px) {
-    .main-content {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
-    }
-  }
-</style>
-
-</head>
-<body>
-
-// Color
-$brown: #2b2520;
-$green: #39dbc2;
-$pink: #f41fbf;
-$yellow: #ffed28;
-$purple: #b028ff;
-$blue: #49A7FF;
-$red: #ff3838;
-$orange: #db7953;
-
-// Font
-@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Rancho&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Molle:ital@1&display=swap');
-
-
-// Size
-$extra-large: 110px;
-$large: 84px;
-
-*, *:before, *:after {
-  box-sizing: border-box;
-}
-
-
-@mixin center {
   display: flex;
   align-items: center;
   justify-content: center;
+
+  position: relative;
+  text-align: center;
 }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
-  min-width: 100vw;
-  background-color: $brown;
-  @include center;
+/* Dark overlay for readable text */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba (o,o,o,o.4);
 }
 
-.container {
-  
-  * {
-    margin: 20px 0;
+/* Text over image */
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 30px;
+  max-width: 1000px;
+}
+
+.hero-overlay h1 {
+  font-size: 65px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.hero-overlay h2 {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.hero-overlay p {
+  font-size: 20px;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  color: white;
+  font-size: 16px;
+  z-index: 2;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 38px;
   }
-  comic-text<div class='container'>
-    <div class='cyber-text'>INVESTIGATION IN OBESITY</div>
+
+  .hero-overlay h2 {
+    font-size: 23px;
+  }
+}
+
+/* Main article container */
+.main-content {
+  background-color: #C9EDF2;
+  max-width: 1100px;
+  width: calc(100% - 40px);
+  margin: 0 auto;
+  padding: 30px;
+  box-sizing: border-box;
+  font-size: 20px;
+  text-align: center;
+}
+
+.main-content p {
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Embedded software */
+.embed-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.embed-container iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  margin: auto;
+}
+
+/* Flourish */
+.flourish-embed {
+  width: 60%;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+/* Datawrapper */
+.datawrapper-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.datawrapper-container iframe {
+  display: block;
+  width: 100%;
+}
+
+/* Mobile adjustments */
+@media (max-width: 900px) {
+  .top-bar h1 {
+    font-size: 32px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+<section class="hero">
+
+  <div class="hero-overlay">
+    <h1>FEAST UPON THIS INVESTIGATION</h1>
+    <h2>A Global Investigation In Obesity Rates</h2>
+  </div>
+
+  <div class="scroll-indicator">
+    ↓ SCROLL TO EXPLORE
+  </div>
+
+</section>
+<body>
+
+<div class="main-content">
+
+  <p>INTRODUCTION HERE</p>
+
+
+
+
+
+
+  <!-- Flourish Photo Slider -->
+  <div class="flourish-embed flourish-photo-slider"
+       data-src="visualisation/31105673">
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+    <noscript>
+      <img
+        src="https://public.flourish.studio/visualisation/31105673/thumbnail"
+        width="60%"
+        alt="Photo slider visualisation">
+    </noscript>
+  </div>
+
+
+
+</div>
+
+</body>
+</html>

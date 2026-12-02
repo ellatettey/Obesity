@@ -7,31 +7,49 @@
 <title>A Global Investigation Into Obesity</title>
 
 <style>
-/* Full-screen opening image */
+
+/* Remove all default browser spacing and borders */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  border: none;
+  font-family: Arial, sans-serif;
+}
+
+/* Full-screen opening section */
 .hero {
   height: 100vh;
   width: 100%;
-  background-image: url('./image/kuo-yang-avocado1.jpg');
-  background-opacity:0.5;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-colour: #ffffff;
+  position: relative;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  position: relative;
   text-align: center;
+  overflow: hidden;
+  background: #ffffff;
 }
 
-/* Dark overlay for readable text */
+/* Background image at 50% opacity */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba (o,o,o,o.4);
+
+  background-image: url('./image/kuo-yang-avocado1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.5;
+  z-index: 0;
 }
 
 /* Text over image */
@@ -62,30 +80,23 @@
 .scroll-indicator {
   position: absolute;
   bottom: 30px;
-  color: white;
+  color: #000000;
   font-size: 16px;
   z-index: 2;
   letter-spacing: 2px;
 }
 
-@media (max-width: 768px) {
-  .hero-overlay h1 {
-    font-size: 38px;
-  }
-
-  .hero-overlay h2 {
-    font-size: 23px;
-  }
-}
-
-/* Main article container */
+/* Main article - full screen width, no border */
 .main-content {
   background-color: #ffffff;
-  max-width: 1100px;
-  width: calc(100% - 40px);
-  margin: 0 auto;
-  padding: 30px;
-  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 5%;
+  border: none;
+  outline: none;
+
   font-size: 20px;
   text-align: center;
 }
@@ -93,6 +104,29 @@
 .main-content p {
   line-height: 1.6;
   margin-bottom: 30px;
+}
+
+/* Flourish visualisations */
+.flourish-embed {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  border: none;
+}
+
+/* Datawrapper charts */
+.datawrapper-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  border: none;
+}
+
+.datawrapper-container iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  margin: auto;
 }
 
 /* Embedded software */
@@ -106,71 +140,36 @@
   display: block;
   width: 100%;
   border: none;
-  margin: auto;
-}
-
-/* Flourish */
-.flourish-embed {
-  width: 60%;
-  max-width: 700px;
-  margin: 30px auto;
-}
-
-/* Datawrapper */
-.datawrapper-container {
-  width: 100%;
-  max-width: 600px;
-  margin: 30px auto;
-}
-
-.datawrapper-container iframe {
-  display: block;
-  width: 100%;
 }
 
 /* Mobile adjustments */
-@media (max-width: 900px) {
-  .top-bar h1 {
-    font-size: 32px;
+@media (max-width: 768px) {
+
+  .hero-overlay h1 {
+    font-size: 38px;
+  }
+
+  .hero-overlay h2 {
+    font-size: 23px;
   }
 
   .main-content {
-    padding: 20px;
-    .main-content {
-  background-color: #ffffff;
-  max-width: 1100px;
-  width: calc(100% - 40px);
-  margin: 0 auto;
-  padding: 30px;
-  box-sizing: border-box;
-  font-size: 20px;
-  text-align: center;
-      .main-content {
-  background-color: #ffffff;
-  max-width: 1100px;
-  width: calc(100% - 40px);
-  margin: 0 auto;
-  padding: 30px;
-  box-sizing: border-box;
-  font-size: 20px;
-  text-align: center;
-
-  /* Decorative avocado-inspired border */
-  border: 8px solid transparent;
-  border-image: url('./image/kuo-yang-avocado1.jpg') 30 stretch;
-}
-
-  /* Image border */
-  border: 35px solid transparent;
-  border-image-source: url('./image/kuo-yang-avocado1.jpg');
-  border-image-slice: 100;
-  border-image-width: 35px;
-  border-image-repeat: stretch;
-}
+    padding: 25px 15px;
+    font-size: 17px;
   }
+
+  .flourish-embed {
+    width: 100%;
+  }
+
 }
+
 </style>
 </head>
+
+<body>
+
+<!-- Opening hero section -->
 <section class="hero">
 
   <div class="hero-overlay">
@@ -183,50 +182,43 @@
   </div>
 
 </section>
-<body>
 
+<!-- Main article -->
 <div class="main-content">
 
   <p>INTRODUCTION HERE</p>
 
-
-
-
-
-
-  <!-- Flourish Photo Slider -->
+  <!-- Flourish Photo Slider 1 -->
   <div class="flourish-embed flourish-photo-slider"
        data-src="visualisation/31105673">
     <script src="https://public.flourish.studio/resources/embed.js"></script>
     <noscript>
       <img
         src="https://public.flourish.studio/visualisation/31105673/thumbnail"
-        width="60%"
+        width="100%"
         alt="Photo slider visualisation">
     </noscript>
   </div>
-  <!-- Flourish Photo Slider -->
+
+  <!-- Flourish Photo Slider 2 -->
   <div class="flourish-embed flourish-photo-slider"
        data-src="visualisation/31108972">
-    <script src="https://public.flourish.studio/resources/embed.js"></script>
     <noscript>
       <img
-        src="https://public.flourish.studio/visualisation/31105673/thumbnail"
-        width="60%"
-        alt="map visualization">
+        src="https://public.flourish.studio/visualisation/31108972/thumbnail"
+        width="100%"
+        alt="Map visualisation">
     </noscript>
   </div>
 
-
-  
-   <!-- Datawrapper Chart -->
+  <!-- Datawrapper Chart -->
   <div class="datawrapper-container">
     <iframe
       title="Average Adult BMI in Egypt, UK, and Portugal"
       aria-label="Line chart"
       src="https://datawrapper.dwcdn.net/TyyMY/1/"
       scrolling="no"
-      width="600"
+      width="900"
       height="376"
       frameborder="0"
       style="border:none;"
@@ -234,20 +226,18 @@
     </iframe>
   </div>
 
-  <!-- Flourish Photo Slider -->
+  <!-- Flourish Photo Slider 3 -->
   <div class="flourish-embed flourish-photo-slider"
        data-src="visualisation/31125940">
-    <script src="https://public.flourish.studio/resources/embed.js"></script>
     <noscript>
       <img
-        src="https://public.flourish.studio/visualisation/31105673/thumbnail"
+        src="https://public.flourish.studio/visualisation/31125940/thumbnail"
         width="100%"
-        alt="chart visualization">
+        alt="Chart visualisation">
     </noscript>
   </div>
-  
-
 
 </div>
+
 </body>
 </html>

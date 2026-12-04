@@ -1,606 +1,356 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Women Hold Up Half the Sky: Female Pioneers in Mountaineering</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-/* GLOBAL STYLING */
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: #f5f3ed;
-    color: #28352f;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 17px;
-    line-height: 1.85;
-}
-
-/* HERO SECTION */
-
-.hero {
-    min-height: 100vh;
-    width: 100%;
-
-    background-image:
-        linear-gradient(
-            rgba(15, 29, 24, 0.48),
-            rgba(15, 29, 24, 0.62)
-        ),
-        url('./image/bisesh-gurung-DWZtqyxYU4s-unsplash-1-scaled.jpg');
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    position: relative;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.hero-overlay {
-    position: relative;
-    z-index: 1;
-    color: white;
-    max-width: 1050px;
-    animation: fadeIn 1.5s ease;
-}
-
-.hero-label {
-    text-transform: uppercase;
-    letter-spacing: 5px;
-    font-size: 12px;
-    font-weight: 600;
-    margin-bottom: 25px;
-    color: #d6e4d9;
-}
-
-.hero-overlay h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(48px, 8vw, 100px);
-    line-height: 1.05;
-    font-weight: 600;
-    margin: 0 0 25px;
-    letter-spacing: -2px;
-}
-
-.hero-overlay h2 {
-    font-size: clamp(19px, 3vw, 28px);
-    font-weight: 400;
-    letter-spacing: 1px;
-    margin-bottom: 15px;
-}
-
-.hero-overlay p {
-    font-size: 16px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #e1e8e2;
-}
-
-.hero-line {
-    width: 70px;
-    height: 2px;
-    background: #c5d7c6;
-    margin: 30px auto;
-}
-
-.scroll-indicator {
-    position: absolute;
-    bottom: 35px;
-    color: white;
-    font-size: 11px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    z-index: 2;
-    animation: float 2s ease-in-out infinite;
-}
-
-/* ANIMATIONS */
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes float {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(8px);
-    }
-}
-/* MAIN ARTICLE */
-
-.main-content {
-    max-width: 1100px;
-    width: calc(100% - 40px);
-    margin: 0 auto;
-    padding: 85px 50px;
-    background: #fffefa;
-    box-shadow: 0 10px 50px rgba(35, 48, 39, 0.05);
-}
-
-/* INTRODUCTION */
-
-.intro {
-    max-width: 850px;
-    margin: 0 auto 65px;
-    font-family: 'Rufina', serif-didone;
-    font-size: 24px;
-    line-height: 1.75;
-    color: #35473c;
-    text-align: left;
-}
-
-.intro::first-letter {
-    float: left;
-    font-size: 80px;
-    line-height: 0.85;
-    padding: 8px 10px 0 0;
-    color: #649BB3;
-}
-
-/* PARAGRAPHS */
-
-.main-content p {
-    max-width: 850px;
-    margin: 0 auto 28px;
-    font-family: 'Rufina', serif-didone;
-    text-align: left;
-    font-size: 24px;
-    line-height: 1.95;
-    color: #505b53;
-}
-
-/* SECTION DIVIDERS */
-
-.section-divider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    margin: 75px auto;
-    max-width: 600px;
-}
-
-.section-divider::before,
-.section-divider::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: #cbd6ca;
-}
-
-.section-divider span {
-    color: #829985;
-    font-size: 18px;
-}
-
-/* SECTION HEADINGS */
-
-.section-heading {
-    max-width: 850px;
-    margin: 75px auto 30px;
-    text-align: left;
-}
-
-.section-heading .eyebrow {
-    color: #7CACBF;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 4vw, 43px);
-    font-weight: 500;
-    line-height: 1.25;
-    color: #7CACBF;
-    margin: 0;
-}
-
-/* QUOTE */
-
-.highlight-quote {
-    max-width: 850px;
-    margin: 65px auto;
-    padding: 35px 40px;
-    background: #7CACBF;
-    border-left: 4px solid #388DB0;
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    line-height: 1.6;
-    font-style: italic;
-    color: #ffffff;
-}
-
-/* STORYMAP */
-
-.embed-container {
-    width: 100%;
-    max-width: 950px;
-    margin: 45px auto 65px;
-    overflow: hidden;
-    border-radius: 5px;
-    box-shadow: 0 12px 35px rgba(34, 49, 39, 0.12);
-}
-
-.embed-container iframe {
-    display: block;
-    width: 100%;
-    border: none;
-}
-
-/* FLOURISH */
-
-.flourish-embed {
-    width: 100%;
-    max-width: 700px;
-    margin: 55px auto;
-}
-
-/* DATAWRAPPER */
-
-.datawrapper-container {
-    width: 100%;
-    max-width: 700px;
-    margin: 55px auto;
-    padding: 25px;
-    background: #f5f6f1;
-    border-radius: 6px;
-}
-
-.datawrapper-container iframe {
-    display: block;
-    width: 100%;
-    border: none;
-}
-
-/* CLOSING SECTION */
-
-.closing-section {
-    max-width: 850px;
-    margin: 85px auto 20px;
-    padding: 45px 40px;
-    background: #7CACBF;
-    color: white;
-    text-align: center;
-     animation: float 4s ease-in-out infinite;
-}
-
-.closing-section p {
-    color: #FFFFFF;
-    text-align: center;
-    font-family: 'Playfair Display', serif;
-    font-size: 19px;
-    line-height: 1.8;
-}
-
-.closing-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 5vw, 45px);
-    font-weight: 500;
-    line-height: 1.3;
-    margin: 0 0 25px;
-    color: white;
-}
-    <!-- RESPONSIVE CSS -->
-
-<style>
-
-@media (max-width: 768px) {
-
-    body {
-        font-size: 16px;
-    }
-
-    .hero {
-        min-height: 85vh;
-    }
-
-    .hero-overlay h1 {
-        letter-spacing: -1px;
-    }
-
-    .hero-label {
-        letter-spacing: 3px;
-    }
-
-    .main-content {
-        width: 100%;
-        padding: 55px 22px;
-    }
-
-    .intro {
-        font-size: 19px;
-    }
-
-    .main-content p {
-        font-size: 15px;
-        line-height: 1.85;
-    }
-
-    .section-heading {
-        margin-top: 55px;
-    }
-
-    .highlight-quote {
-        padding: 25px;
-        font-size: 21px;
-    }
-
-    .embed-container iframe {
-        min-height: 600px;
-    }
-
-    .datawrapper-container {
-        padding: 12px;
-    }
-
-    .closing-section {
-        padding: 35px 22px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .hero-overlay h1 {
-        font-size: 43px;
-    }
-
-    .hero-overlay h2 {
-        font-size: 19px;
-    }
-
-    .intro {
-        font-size: 18px;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .section-divider {
-        margin: 50px auto;
-    }
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- HERO SECTION -->
-
-<section class="hero">
-
-    <div class="hero-overlay">
-
-        <div class="hero-label">
-            P3107 ~ Strathclyde University
-        </div>
-
-        <h1>WOMEN HOLD UP HALF THE SKY</h1>
-
-        <div class="hero-line"></div>
-
-        <h2>Female Pioneers in the World of Mountaineering</h2>
-
-
-    </div>
-
-    <div class="scroll-indicator">
-        ↓ &nbsp; Scroll for more
-    </div>
-
-</section>
-
-<main class="main-content">
-
-<!-- INTRODUCTION -->
-
-<div class="intro">
-<p>PARA 1</p>
-<p>
-PARA 2</p>
-</div>
-
-
-<div class="section-divider">
-    <span>✦</span>
-</div>
-
-<!-- STORYMAP -->
-
-<div class="section-heading">
-    <h2>Tracing the Footsteps</h2>
-</div>
-
-<div class="embed-container">
-    <iframe
-        src="https://uploads.knightlab.com/storymapjs/9793fe36883d807e86f2bd657f29703c/ella-tettey-journalism/index.html"
-        height="800"
-        title="Women in Mountaineering StoryMap">
-    </iframe>
-</div>
-
-<div class="section-divider">
-    <span>✦</span>
-</div>
-
-<!-- CLOTHING SECTION -->
-
-<div class="section-heading">
-    <h2>Climbing Mountains in a Man's World</h2>
-</div>
-
-<p>
-Reaching the summit was only one of the challenges these women faced. Beyond the physical demands of mountaineering, they had to contend with widespread scepticism about women's capabilities, restrictive societal expectations and, perhaps surprisingly, some rather impractical climbing attire. For many early female mountaineers, dressing appropriately for an expedition was not simply a matter of practicality. Women were expected to maintain standards of dress and appearance, even in the most demanding environments. The result was clothing that could make an already formidable ascent considerably more difficult.
-</p>
-
-<p>
-Consider Henriette d'Angeville, the second woman to summit Mont Blanc. Unwilling to abandon the fashions of her time, she undertook her expedition wearing a remarkable 7kg petticoat over woollen men's pantaloons, finished with a feather boa. Similarly, Lucy Walker, the first woman to summit the Matterhorn, favoured a long white dress for her ascent, reflecting the societal expectations placed upon women even in the mountains.
-</p>
-
-<p>
-The comparison below between Henriette d'Angeville in 1818 and Margarita Monero in 2025 illustrates just how dramatically mountaineering equipment and clothing have evolved. Even the tools of the trade tell a story: d'Angeville's ice axe bears little resemblance to the lightweight, purpose-designed equipment used by modern climbers.
-</p>
-
-<!-- FLOURISH PHOTO SLIDER -->
-
-<div class="flourish-embed flourish-photo-slider"
-     data-src="visualisation/31091411">
-
-    <script src="https://public.flourish.studio/resources/embed.js"></script>
-
-    <noscript>
-        <img
-            src="https://public.flourish.studio/visualisation/31091411/thumbnail"
-            width="100%"
-            alt="Comparison of historical and modern mountaineering clothing">
-    </noscript>
-
-</div>
-
-<p>
-The additional weight of clothing and equipment worn by early female pioneers could have added approximately 10 to 12kg to their expeditions. Today, mountaineering equipment is designed with safety and weight in mind, with relatively little distinction between the equipment used by male and female climbers.
-</p>
-
-<div class="section-divider">
-    <span>✦</span>
-</div>
-
-<!-- STATISTICS SECTION -->
-
-<div class="section-heading">
-    <h2>Has the Gender Gap Narrowed?</h2>
-</div>
-
-<p>
-Half a century after Junko Tabei's historic ascent, Mount Everest has become increasingly commercialised, with hundreds of successful summits recorded in many climbing seasons. More men and women than ever before are pursuing the ambition of reaching the world's highest peak.
-</p>
-
-<p>
-With growing participation in mountaineering, we would reasonably expect the gender gap on Everest to be narrowing. However, data sourced from the Himalayan Database suggests a more complicated picture. Although the number of women successfully summiting Everest has increased, the proportion of female climbers relative to their male counterparts has not followed the same trajectory. Despite an additional 63 women successfully reaching the summit in 2025, the gender ratio continues to move in the wrong direction.
-</p>
-
-<p>
-Since Tabei's historic achievement, women have continued to make their mark on Everest. Yet, when considering the overall number of successful summits, women still account for less than a quarter. Fifty years on, this is a striking reminder that individual achievements, however extraordinary, do not automatically translate into equality of representation.
-</p>
-
-<!-- DATAWRAPPER CHART -->
-
-<div class="datawrapper-container">
-
-    <iframe
-        title="Total Number of Male and Female Successful Summits on Mount Everest"
-        aria-label="Small multiple pie chart"
-        src="https://datawrapper.dwcdn.net/kwBjP/1/"
-        scrolling="no"
-        height="376"
-        frameborder="0"
-        data-external="1">
-    </iframe>
-
-</div>
-
-<p>
-These figures reinforce why visibility matters. Representation has the power to challenge assumptions. When women see others like themselves reaching the summit, they are more likely to believe that they can do so too. Every successful ascent helps to challenge the perception that mountaineering is a predominantly male pursuit, creating opportunities and inspiration for those who follow.
-</p>
-
-<div class="section-divider">
-    <span>✦</span>
-</div>
-
-<!-- SHERPA SECTION -->
-
-<div class="section-heading">
-    <h2>Recognising Every Climber</h2>
-</div>
-
-<p>
-One important consideration when interpreting these figures is the inclusion of Sherpa climbers. The dataset used in this analysis includes Sherpas where they are recorded, although the figures may not represent the full number involved, particularly where individuals have gone undocumented.
-</p>
-
-<p>
-It is important that these achievements are not overlooked. Sherpa climbers are an integral part of Himalayan mountaineering, and their contributions to successful expeditions deserve recognition alongside those of every other climber. It was particularly striking to discover datasets that excluded Sherpas from recorded summit achievements altogether. Their experiences and accomplishments are an essential part of the history of mountaineering and should not be written out of it.
-</p>
-
-<!-- HIGHLIGHTED QUOTE -->
-
-<div class="highlight-quote">
-To every girl and woman reading this: the mountains have never belonged to one gender, and neither do the dreams that take us towards them.
-</div>
-
-<!-- CONCLUSION -->
-
-<div class="section-heading">
-    <h2>The Next Generation of Pioneers</h2>
-</div>
-
-<p>
-Think of the women who came before us. Women who climbed in cumbersome clothing, faced disbelief and challenged expectations at every turn. Women who stood at the foot of mountains that society told them they could never climb, and chose to climb them anyway. From the Parminter relatives to Junko Tabei, each generation has helped make the path a little wider for the next.
-</p>
-
-<p>
-Their achievements remind us that progress begins when someone dares to challenge what is considered possible. But their legacy should not simply be measured by the summits they reached; it should be measured by the women they inspired to begin their own journeys.
-</p>
-
-<p>
-So seek out those who encourage you. Find your fellow adventurers. Whether your mountain is Everest or an entirely different challenge, you deserve the opportunity to reach your own summit.
-</p>
-
-<!-- FINAL MESSAGE -->
-
-<div class="closing-section">
-
-    <h2>The next fifty years belong to the women who dare to reach higher.</h2>
-
-    <p>
-    We have spent centuries proving that women belong on the mountains. Now it is time to make sure the next generation never has to prove it at all.
-    </p>
-
-    <p>
-    Let's keep climbing, keep celebrating one another and keep changing the statistics.
-    </p>
-
-</div>
-
-</main>
-
-
-
-</body>
+<!DOCTYPE HTML>
+<!--
+	Story by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Story by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="divided">
+
+				<!-- One -->
+					<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
+						<div class="content">
+							<h1>Story</h1>
+							<p class="major">A (modular, highly tweakable) responsive one-page template designed by <a href="https://html5up.net">HTML5 UP</a> and released for free under the <a href="https://html5up.net/license">Creative Commons</a>.</p>
+							<ul class="actions stacked">
+								<li><a href="#first" class="button big wide smooth-scroll-middle">Get Started</a></li>
+							</ul>
+						</div>
+						<div class="image">
+							<img src="images/banner.jpg" alt="" />
+						</div>
+					</section>
+
+				<!-- Two -->
+					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="first">
+						<div class="content">
+							<h2>Magna etiam feugiat</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id ante sed ex pharetra lacinia sit amet vel massa. Donec facilisis laoreet nulla eu bibendum. Donec ut ex risus. Fusce lorem lectus, pharetra pretium massa et, hendrerit vestibulum odio lorem ipsum dolor sit amet.</p>
+							<ul class="actions stacked">
+								<li><a href="#" class="button">Learn More</a></li>
+							</ul>
+						</div>
+						<div class="image">
+							<img src="images/spotlight01.jpg" alt="" />
+						</div>
+					</section>
+
+				<!-- Three -->
+					<section class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
+						<div class="content">
+							<h2>Tempus adipiscing</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id ante sed ex pharetra lacinia sit amet vel massa. Donec facilisis laoreet nulla eu bibendum. Donec ut ex risus. Fusce lorem lectus, pharetra pretium massa et, hendrerit vestibulum odio lorem ipsum dolor sit amet.</p>
+							<ul class="actions stacked">
+								<li><a href="#" class="button">Learn More</a></li>
+							</ul>
+						</div>
+						<div class="image">
+							<img src="images/spotlight02.jpg" alt="" />
+						</div>
+					</section>
+
+				<!-- Four -->
+					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in">
+						<div class="content">
+							<h2>Pharetra etiam nulla</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id ante sed ex pharetra lacinia sit amet vel massa. Donec facilisis laoreet nulla eu bibendum. Donec ut ex risus. Fusce lorem lectus, pharetra pretium massa et, hendrerit vestibulum odio lorem ipsum dolor sit amet.</p>
+							<ul class="actions stacked">
+								<li><a href="#" class="button">Learn More</a></li>
+							</ul>
+						</div>
+						<div class="image">
+							<img src="images/spotlight03.jpg" alt="" />
+						</div>
+					</section>
+
+				<!-- Five -->
+					<section class="wrapper style1 align-center">
+						<div class="inner">
+							<h2>Massa sed condimentum</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id ante sed ex pharetra lacinia sit amet vel massa. Donec facilisis laoreet nulla eu bibendum. Donec ut ex risus. Fusce lorem lectus, pharetra pretium massa et, hendrerit vestibulum odio lorem ipsum.</p>
+						</div>
+
+						<!-- Gallery -->
+							<div class="gallery style2 medium lightbox onscroll-fade-in">
+								<article>
+									<a href="images/gallery/fulls/01.jpg" class="image">
+										<img src="images/gallery/thumbs/01.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Ipsum Dolor</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/02.jpg" class="image">
+										<img src="images/gallery/thumbs/02.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Feugiat Lorem</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/03.jpg" class="image">
+										<img src="images/gallery/thumbs/03.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Magna Amet</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/04.jpg" class="image">
+										<img src="images/gallery/thumbs/04.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Sed Tempus</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/05.jpg" class="image">
+										<img src="images/gallery/thumbs/05.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Ultrices Magna</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/06.jpg" class="image">
+										<img src="images/gallery/thumbs/06.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Sed Tempus</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/07.jpg" class="image">
+										<img src="images/gallery/thumbs/07.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Ipsum Lorem</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/08.jpg" class="image">
+										<img src="images/gallery/thumbs/08.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Magna Risus</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/09.jpg" class="image">
+										<img src="images/gallery/thumbs/09.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Tempus Dolor</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/10.jpg" class="image">
+										<img src="images/gallery/thumbs/10.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Sed Etiam</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/11.jpg" class="image">
+										<img src="images/gallery/thumbs/11.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Magna Lorem</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+								<article>
+									<a href="images/gallery/fulls/12.jpg" class="image">
+										<img src="images/gallery/thumbs/12.jpg" alt="" />
+									</a>
+									<div class="caption">
+										<h3>Ipsum Dolor</h3>
+										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
+										<ul class="actions fixed">
+											<li><span class="button small">Details</span></li>
+										</ul>
+									</div>
+								</article>
+							</div>
+
+					</section>
+
+				<!-- Six -->
+					<section class="wrapper style1 align-center">
+						<div class="inner">
+							<h2>Ipsum sed consequat</h2>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id ante sed ex pharetra lacinia sit amet vel massa. Donec facilisis laoreet nulla eu bibendum. Donec ut ex risus. Fusce lorem lectus, pharetra pretium massa et, hendrerit vestibulum odio lorem ipsum.</p>
+							<div class="items style1 medium onscroll-fade-in">
+								<section>
+									<span class="icon style2 major fa-gem"></span>
+									<h3>Lorem</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-save"></span>
+									<h3>Ipsum</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-chart-bar"></span>
+									<h3>Dolor</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-wifi"></span>
+									<h3>Amet</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-cog"></span>
+									<h3>Magna</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon style2 major fa-paper-plane"></span>
+									<h3>Tempus</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-desktop"></span>
+									<h3>Aliquam</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-sync-alt"></span>
+									<h3>Elit</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-hashtag"></span>
+									<h3>Morbi</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-bolt"></span>
+									<h3>Turpis</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-envelope"></span>
+									<h3>Ultrices</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+								<section>
+									<span class="icon solid style2 major fa-leaf"></span>
+									<h3>Risus</h3>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
+								</section>
+							</div>
+						</div>
+					</section>
+
+				<!-- Seven -->
+					<section class="wrapper style1 align-center">
+						<div class="inner medium">
+							<h2>Get in touch</h2>
+							<form method="post" action="#">
+								<div class="fields">
+									<div class="field half">
+										<label for="name">Name</label>
+										<input type="text" name="name" id="name" value="" />
+									</div>
+									<div class="field half">
+										<label for="email">Email</label>
+										<input type="email" name="email" id="email" value="" />
+									</div>
+									<div class="field">
+										<label for="message">Message</label>
+										<textarea name="message" id="message" rows="6"></textarea>
+									</div>
+								</div>
+								<ul class="actions special">
+									<li><input type="submit" name="submit" id="submit" value="Send Message" /></li>
+								</ul>
+							</form>
+
+						</div>
+					</section>
+
+				<!-- Footer -->
+					<footer class="wrapper style1 align-center">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="#" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
+								<li><a href="#" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
+								<li><a href="#" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="#" class="icon brands style2 fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+								<li><a href="#" class="icon style2 fa-envelope"><span class="label">Email</span></a></li>
+							</ul>
+							<p>&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>

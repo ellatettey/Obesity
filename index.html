@@ -1,3327 +1,608 @@
-<!DOCTYPE HTML>
-<!--
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	Note: Only needed for demo purposes. Delete for production sites.
--->
-.imports {
-@import 'libs/vars';
-@import 'libs/functions';
-@import 'libs/mixins';
-@import 'libs/vendor';
-@import 'libs/breakpoints';
-@import 'libs/html-grid';
+<title>Women Hold Up Half the Sky: Female Pioneers in Mountaineering</title>
 
-/*
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-*/
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL STYLING */
+
+* {
+    box-sizing: border-box;
 }
 
-/* Banner (transitions) */
-
-	.banner {
-
-		// Mixin.
-			@mixin transition-banner($event) {
-				$x: null;
-				$y: null;
-
-				@if ($event == 'load') {
-					$x: 'body.is-preload &';
-					$y: _duration(on-load);
-				}
-				@else if ($event == 'scroll') {
-					$x: '&.is-inactive';
-					$y: _duration(on-scroll);
-				}
-
-				// Content.
-					&.on#{$event}-content-fade-up {
-						.content {
-							@include vendor('transition', 'none');
-						}
-
-						#{$x} {
-							.content {
-								@include vendor('transform', 'none');
-								opacity: 1;
-							}
-						}
-					}
-
-					&.on#{$event}-content-fade-down {
-						.content {
-							@include vendor('transition', 'none');
-						}
-
-						#{$x} {
-							.content {
-								@include vendor('transform', 'none');
-								opacity: 1;
-							}
-						}
-					}
-
-					&.on#{$event}-content-fade-left {
-						.content {
-							@include vendor('transition', 'none');
-						}
-
-						#{$x} {
-							.content {
-								@include vendor('transform', 'none');
-								opacity: 1;
-							}
-						}
-					}
-
-					&.on#{$event}-content-fade-right {
-						.content {
-							@include vendor('transition', 'none');
-						}
-
-						#{$x} {
-							.content {
-								@include vendor('transform', 'none');
-								opacity: 1;
-							}
-						}
-					}
-
-					&.on#{$event}-content-fade-in {
-						.content {
-							@include vendor('transition', 'none');
-						}
-
-						#{$x} {
-							.content {
-								@include vendor('transform', 'none');
-								opacity: 1;
-							}
-						}
-					}
-
-				// Image.
-					&.on#{$event}-image-fade-up {
-						.image {
-							@include vendor('transition', 'none');
-
-							img {
-								@include vendor('transition', 'none');
-							}
-						}
-
-						#{$x} {
-							.image {
-								@include vendor('transform', 'none');
-								opacity: 1;
-
-								img {
-									opacity: 1;
-								}
-							}
-						}
-					}
-
-					&.on#{$event}-image-fade-down {
-						.image {
-							@include vendor('transition', 'none');
-
-							img {
-								@include vendor('transition', 'none');
-							}
-						}
-
-						#{$x} {
-							.image {
-								@include vendor('transform', 'none');
-								opacity: 1;
-
-								img {
-									opacity: 1;
-								}
-							}
-						}
-					}
-
-					&.on#{$event}-image-fade-left {
-						.image {
-							@include vendor('transition', 'none');
-
-							img {
-								@include vendor('transition', 'none');
-							}
-						}
-
-						#{$x} {
-							.image {
-								@include vendor('transform', 'none');
-								opacity: 1;
-
-								img {
-									opacity: 1;
-								}
-							}
-						}
-					}
-
-					&.on#{$event}-image-fade-right {
-						.image {
-							@include vendor('transition', 'none');
-
-							img {
-								@include vendor('transition', 'none');
-							}
-						}
-
-						#{$x} {
-							.image {
-								@include vendor('transform', 'none');
-								opacity: 1;
-
-								img {
-									opacity: 1;
-								}
-							}
-						}
-					}
-
-					&.on#{$event}-image-fade-in {
-						.image {
-							img {
-								@include vendor('transition', 'none');
-							}
-						}
-
-						#{$x} {
-							.image {
-								img {
-									opacity: 1;
-								}
-							}
-						}
-					}
-
-			}
-
-		// On Load.
-			@include transition-banner('load');
-
-		// On Scroll.
-			@include transition-banner('scroll');
-
-	}
-@import 'libs/vars';
-@import 'libs/functions';
-@import 'libs/mixins';
-@import 'libs/vendor';
-@import 'libs/breakpoints';
-@import 'libs/html-grid';
-@import 'fontawesome-all.min.css';
-@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300i,400,400i');
-
-/*
-	Story by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-*/
-
-// Breakpoints.
-
-	@include breakpoints((
-		xlarge:   ( 1281px,  1680px ),
-		large:    ( 981px,   1280px ),
-		medium:   ( 737px,   980px  ),
-		small:    ( 481px,   736px  ),
-		xsmall:   ( 361px,   480px  ),
-		xxsmall:  ( null,    360px  )
-	));
-
-// Mixins.
-
-	@mixin color($p) {
-		@include color-typography($p);
-		@include color-box($p);
-		@include color-button($p);
-		@include color-form($p);
-		@include color-icon($p);
-		@include color-list($p);
-		@include color-section($p);
-		@include color-table($p);
-		@include color-banner($p);
-		@include color-spotlight($p);
-		@include color-gallery($p);
-		@include color-items($p);
-		@include color-index($p);
-	}
-
-// Phone.
-
-	@mixin phone($image-width) {
-		@include vendor('flex-grow', '0');
-		@include vendor('flex-shrink', '0');
-		border-radius: 0;
-		border: solid _size(border-width);
-
-		img {
-			@include vendor('object-fit', 'cover');
-			@include vendor('object-position', 'center');
-			display: block;
-			width: 100%;
-			height: 100%;
-			border-radius: 0;
-		}
-
-		&:before {
-			content: '';
-			display: block;
-			background-position: center;
-			background-repeat: no-repeat;
-			border: solid _size(border-width);
-			border-bottom: 0;
-		}
-
-		&:after {
-			content: '';
-			display: block;
-			background-position: center;
-			background-repeat: no-repeat;
-			border: solid _size(border-width);
-			border-top: 0;
-		}
-
-		@include resize-phone($image-width, 1);
-	}
-
-	@mixin resize-phone($image-width, $image-factor) {
-		$image-pad-top: 2.5rem;
-		$image-pad-bottom: 3rem;
-		$image-height: ($image-width * (1920 / 1080));
-
-		width: ($image-width * $image-factor);
-		height: (($image-width * $image-factor) * (1920 / 1080));
-		margin-top: ($image-pad-top * $image-factor);
-		margin-bottom: (_size(element-margin) + ($image-pad-bottom * $image-factor));
-
-		&:before {
-			height: ($image-pad-top * $image-factor);
-			background-size: (64px * $image-factor) (32px * $image-factor);
-			margin-top: (($image-pad-top * $image-factor) * -1);
-			border-radius: (1rem * $image-factor) (1rem * $image-factor) 0 0;
-		}
-
-		&:after {
-			height: ($image-pad-bottom * $image-factor);
-			background-size: (64px * $image-factor) (32px * $image-factor);
-			margin-bottom: (($image-pad-bottom * $image-factor) * -1);
-			border-radius: 0 0 (1rem * $image-factor) (1rem * $image-factor);
-		}
-	}
-
-	@mixin color-phone($p) {
-		border-color: _palette($p, border);
-		background-color: _palette($p, border);
-
-		@if ($p != 'invert') {
-			border-width: 0;
-		}
-		@else {
-			border-width: _size(border-width);
-		}
-
-		&:before {
-			background-image: svg-url('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="32px" viewBox="0 0 64 32" zoomAndPan="disable"><style>rect {fill: transparent; stroke: #{_palette($p, border)}; stroke-width: #{_size(border-width)}; }</style><rect rx="4" ry="4" x="11" y="12" width="42" height="8" vector-effect="non-scaling-stroke" /></svg>');
-			border-color: _palette($p, border);
-
-			@if ($p == 'invert') {
-				width: calc(100% + #{_size(border-width) * 2});
-				margin-left: (_size(border-width) * -1);
-			}
-			@else {
-				width: 100%;
-			}
-		}
-
-		&:after {
-			background-image: svg-url('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="32px" viewBox="0 0 64 32" zoomAndPan="disable"><style>circle {fill: transparent; stroke: #{_palette($p, border)}; stroke-width: #{_size(border-width)}; }</style><circle cx="32" cy="16" r="14" vector-effect="non-scaling-stroke" /></svg>');
-			border-color: _palette($p, border);
-
-			@if ($p == 'invert') {
-				width: calc(100% + #{_size(border-width) * 2});
-				margin-left: (_size(border-width) * -1);
-			}
-			@else {
-				width: 100%;
-			}
-		}
-	}
-
-	@mixin color-phone-variant($v, $p) {
-		@if ($v == 'android') {
-			&:after {
-				background-image: svg-url('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="32px" viewBox="0 0 64 32" zoomAndPan="disable"><style>rect {fill: transparent; stroke: #{_palette($p, border)}; stroke-width: #{_size(border-width)}; }</style><rect rx="4" ry="4" x="6" y="4" width="52" height="24" vector-effect="non-scaling-stroke" /></svg>');
-			}
-		}
-		@else if ($p == 'iphone') {
-			// ...
-		}
-	}
-
-// Base.
-
-	@import 'base/reset';
-	@import 'base/page';
-	@import 'base/typography';
-
-// Component.
-
-	@import 'components/row';
-	@import 'components/box';
-	@import 'components/button';
-	@import 'components/form';
-	@import 'components/icon';
-	@import 'components/image';
-	@import 'components/list';
-	@import 'components/actions';
-	@import 'components/icons';
-	@import 'components/section';
-	@import 'components/table';
-	@import 'components/banner';
-	@import 'components/spotlight';
-	@import 'components/gallery';
-	@import 'components/wrapper';
-	@import 'components/items';
-	@import 'components/index';
-
-// Layout.
-
-	@import 'layout/wrapper';
-/* Wrapper (style1) */
-
-	.wrapper.style1 {
-		> .inner {
-			@include padding(_size(padding, default), _size(padding, default) * 0.5);
-			margin: 0 auto;
-			max-width: 100%;
-			width: _size(inner);
-
-			&.medium {
-				width: _size(inner) * 0.75;
-			}
-
-			&.small {
-				width: _size(inner) * 0.5;
-			}
-		}
-
-		@include breakpoint('<=xlarge') {
-			> .inner {
-				@include padding(_size(padding, xlarge), _size(padding, xlarge) * 0.5);
-			}
-		}
-
-		@include breakpoint('<=large') {
-			> .inner {
-				@include padding(_size(padding, large), _size(padding, large));
-			}
-		}
-
-		@include breakpoint('<=medium') {
-			> .inner {
-				@include padding(_size(padding, medium) * 1.5, _size(padding, medium));
-			}
-		}
-
-		@include breakpoint('<=small') {
-			> .inner {
-				@include padding(_size(padding, small) * 1.5, _size(padding, small));
-			}
-		}
-	}
-
-/* Wrapper (style2) */
-
-	.wrapper.style2 {
-		padding: _size(padding, default);
-		background-color: _palette(bg-alt);
-
-		> .inner {
-			@include padding(_size(padding, default) * 0.75, _size(padding, default) * 0.5);
-			background-color: _palette(bg);
-			border-radius: _size(border-radius-alt);
-			margin: 0 auto;
-			max-width: 100%;
-			position: relative;
-			width: _size(inner);
-			z-index: 1;
-
-			&.medium {
-				width: _size(inner) * 0.75;
-			}
-
-			&.small {
-				width: _size(inner) * 0.5;
-			}
-		}
-
-		@include breakpoint('<=xlarge') {
-			padding: _size(padding, xlarge);
-
-			> .inner {
-				@include padding(_size(padding, xlarge) * 0.75, _size(padding, xlarge) * 0.5);
-			}
-		}
-
-		@include breakpoint('<=large') {
-			padding: _size(padding, large);
-
-			> .inner {
-				@include padding(_size(padding, large) * 0.75, _size(padding, large) * 0.5);
-			}
-		}
-
-		@include breakpoint('<=medium') {
-			padding: _size(padding, medium) * 0.75;
-
-			> .inner {
-				@include padding(_size(padding, medium), _size(padding, medium) * 0.75);
-			}
-		}
-
-		@include breakpoint('<=small') {
-			padding: _size(padding, small) * 0.75;
-
-			> .inner {
-				@include padding(_size(padding, small), _size(padding, small) * 0.75);
-			}
-		}
-	}
-
-	#wrapper {
-		> .wrapper.style2 {
-			&.invert {
-				&:not(.color1):not(.color2):not(.color3):not(.color4):not(.color5):not(.color6):not(.color7) {
-					background-color: _palette(invert, bg-alt);
-				}
-
-				> .inner {
-					background-color: _palette(invert, bg);
-				}
-			}
-		}
-	}
-<html>
-	<head>
-		<title>Story by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- Wrapper -->
-			<div id="wrapper" class="divided">
-
-				<!-- Banner -->
-					<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
-						<div class="content">
-							<h1>Story</h1>
-							<p class="major">A (modular, highly tweakable) responsive one-page template designed by <a href="https://html5up.net">HTML5 UP</a> and released for free under the <a href="https://html5up.net/license">Creative Commons</a>.</p>
-							<p>This is a <strong>Banner</strong> element, and it's generally used as an introduction or opening statement. You can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-banner">details</a>).</p>
-							<ul class="actions stacked">
-								<li><a href="#first" class="button large wide smooth-scroll-middle">Get Started</a></li>
-							</ul>
-						</div>
-						<div class="image">
-							<img src="images/banner.jpg" alt="" />
-						</div>
-					</section>
-
-				<!-- Spotlight -->
-					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="first">
-						<div class="content">
-							<h2>Spotlight</h2>
-							<p>This is a <strong>Spotlight</strong> element, and it's generally used &ndash; as its name implies &ndash; to spotlight a particular feature, subject, or pretty much whatever. You can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-spotlight">details</a>).</p>
-							<ul class="actions stacked">
-								<li><a href="#" class="button">Learn More</a></li>
-							</ul>
-						</div>
-						<div class="image">
-							<img src="images/spotlight01.jpg" alt="" />
-						</div>
-					</section>
-
-				<!-- Spotlight -->
-					<section class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
-						<div class="content">
-							<h2>Spotlight</h2>
-							<p>This is also a <strong>Spotlight</strong> element, and it's here because this demo would look a bit empty with just one spotlight. Like all spotlights, you can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-spotlight">details</a>).</p>
-							<ul class="actions stacked">
-								<li><a href="#" class="button">Learn More</a></li>
-							</ul>
-						</div>
-						<div class="image">
-							<img src="images/spotlight02.jpg" alt="" />
-						</div>
-					</section>
-
-				<!-- Spotlight -->
-					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in">
-						<div class="content">
-							<h2>Spotlight</h2>
-							<p>And yes, this is another <strong>Spotlight</strong> element, and it's also here because I need to fill a bit of space. Naturally, like any other spotlight, you can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-spotlight">details</a>).</p>
-							<ul class="actions stacked">
-								<li><a href="#" class="button">Learn More</a></li>
-							</ul>
-						</div>
-						<div class="image">
-							<img src="images/spotlight03.jpg" alt="" />
-						</div>
-					</section>
-
-				<!-- Gallery -->
-					<section class="wrapper style1 align-center">
-						<div class="inner">
-							<h2>Gallery</h2>
-							<p>This is a <strong>Gallery</strong> element. It can behave as a lightbox (when given the <code>lightbox</code> class), and you can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-gallery">details</a>).</p>
-						</div>
-
-						<!-- Gallery -->
-							<div class="gallery style2 medium lightbox onscroll-fade-in">
-								<article>
-									<a href="images/gallery/fulls/01.jpg" class="image">
-										<img src="images/gallery/thumbs/01.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/02.jpg" class="image">
-										<img src="images/gallery/thumbs/02.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/03.jpg" class="image">
-										<img src="images/gallery/thumbs/03.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/04.jpg" class="image">
-										<img src="images/gallery/thumbs/04.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/05.jpg" class="image">
-										<img src="images/gallery/thumbs/05.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/06.jpg" class="image">
-										<img src="images/gallery/thumbs/06.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/07.jpg" class="image">
-										<img src="images/gallery/thumbs/07.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/08.jpg" class="image">
-										<img src="images/gallery/thumbs/08.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/09.jpg" class="image">
-										<img src="images/gallery/thumbs/09.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/10.jpg" class="image">
-										<img src="images/gallery/thumbs/10.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/11.jpg" class="image">
-										<img src="images/gallery/thumbs/11.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-								<article>
-									<a href="images/gallery/fulls/12.jpg" class="image">
-										<img src="images/gallery/thumbs/12.jpg" alt="" />
-									</a>
-									<div class="caption">
-										<h3>Title</h3>
-										<p>Lorem ipsum dolor amet, consectetur magna etiam elit. Etiam sed ultrices.</p>
-										<ul class="actions fixed">
-											<li><span class="button small">Details</span></li>
-										</ul>
-									</div>
-								</article>
-							</div>
-
-					</section>
-
-				<!-- Items -->
-					<section class="wrapper style1 align-center">
-						<div class="inner">
-							<h2>Items</h2>
-							<p>This is an <strong>Items</strong> element, and it's basically just a grid for organizing items of various types. You can customize its <span class="demo-controls">appearance with a number of modifiers</span>, as well as assign it an optional <code>onload</code> or <code>onscroll</code> transition modifier (<a href="#reference-items">details</a>).</p>
-							<div class="items style1 medium onscroll-fade-in">
-								<section>
-									<span class="icon style2 major fa-gem"></span>
-									<h3>One</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-save"></span>
-									<h3>Two</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-chart-bar"></span>
-									<h3>Three</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-wifi"></span>
-									<h3>Four</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-cog"></span>
-									<h3>Five</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon style2 major fa-paper-plane"></span>
-									<h3>Six</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-desktop"></span>
-									<h3>Seven</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-sync-alt"></span>
-									<h3>Eight</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-hashtag"></span>
-									<h3>Nine</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-bolt"></span>
-									<h3>Ten</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon style2 major fa-envelope"></span>
-									<h3>Eleven</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-								<section>
-									<span class="icon solid style2 major fa-leaf"></span>
-									<h3>Twelve</h3>
-									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-								</section>
-							</div>
-						</div>
-					</section>
-
-				<!-- Additional Elements -->
-					<section class="wrapper style1 align-center">
-						<div class="inner">
-							<h2>Additional Elements</h2>
-							<p>Finally, here are some additional elements you <em>might</em> find useful (and yup, they look fine with any <span class="demo-controls">appearance</span>).</p>
-							<div class="index align-left">
-
-								<!-- Text -->
-									<section>
-										<header>
-											<h3>Text</h3>
-										</header>
-										<div class="content">
-
-											<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-											This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-											This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>.
-											Finally, this is a <a href="#">link</a>.</p>
-
-										</div>
-									</section>
-
-								<!-- Heading -->
-									<section>
-										<header>
-											<h3>Headings</h3>
-										</header>
-										<div class="content">
-
-											<h1>Heading Level 1</h1>
-											<h2>Heading Level 2</h2>
-											<h3>Heading Level 3</h3>
-											<h4>Heading Level 4</h4>
-											<h5>Heading Level 5</h5>
-											<h6>Heading Level 6</h6>
-
-											<hr />
-
-											<header>
-												<h1>Heading with a Subtitle</h1>
-												<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-											</header>
-											<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-
-											<hr />
-
-											<header>
-												<h2>Heading with a Subtitle</h2>
-												<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-											</header>
-											<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-
-											<hr />
-
-											<header>
-												<h3>Heading with a Subtitle</h3>
-												<p>Lorem ipsum dolor sit amet nullam id egestas urna aliquam</p>
-											</header>
-											<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-
-										</div>
-									</section>
-
-								<!-- Unordered List -->
-									<section>
-										<header>
-											<h3>Unordered List</h3>
-										</header>
-										<div class="content">
-
-											<h4>Default</h4>
-											<ul>
-												<li>Lorem ipsum dolor sit amet</li>
-												<li>Interdum adipiscing gravida odio</li>
-												<li>Porttitor sem non integer</li>
-												<li>Non faucibus ornare mi ut ante</li>
-												<li>Sagittis adipiscing eleifend</li>
-												<li>Felis amet dolore viverra</li>
-											</ul>
-
-											<h4>Alternate</h4>
-											<ul class="alt">
-												<li>Lorem ipsum dolor sit amet</li>
-												<li>Interdum adipiscing gravida odio</li>
-												<li>Porttitor sem non integer</li>
-												<li>Non faucibus ornare mi ut ante</li>
-												<li>Sagittis adipiscing eleifend</li>
-												<li>Felis amet dolore viverra</li>
-											</ul>
-
-										</div>
-									</section>
-
-								<!-- Ordered List -->
-									<section>
-										<header>
-											<h3>Ordered List</h3>
-										</header>
-										<div class="content">
-
-											<ol>
-												<li>Lorem ipsum dolor sit amet</li>
-												<li>Interdum adipiscing gravida odio</li>
-												<li>Porttitor sem non integer</li>
-												<li>Non faucibus ornare mi ut ante</li>
-												<li>Sagittis adipiscing eleifend</li>
-												<li>Felis amet dolore viverra</li>
-											</ol>
-
-										</div>
-									</section>
-
-								<!-- Definition List -->
-									<section>
-										<header>
-											<h3>Definition List</h3>
-										</header>
-										<div class="content">
-
-											<dl>
-												<dt>Interdum adipiscing odio</dt>
-												<dd>
-													<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent fringilla quis tincidunt felis sagittis eget tempus euismod. Ante ipsum primis vestibulum.</p>
-												</dd>
-												<dt>Non faucibus ornare mi ut ante</dt>
-												<dd>
-													<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent fringilla quis tincidunt felis sagittis eget tempus euismod. Ante ipsum primis vestibulum.</p>
-												</dd>
-												<dt>Felis amet dolore viverra</dt>
-												<dd>
-													<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent fringilla quis tincidunt felis sagittis eget tempus euismod. Ante ipsum primis vestibulum.</p>
-												</dd>
-											</dl>
-
-										</div>
-									</section>
-
-								<!-- Blockquote -->
-									<section>
-										<header>
-											<h3>Blockquote</h3>
-										</header>
-										<div class="content">
-
-											<blockquote>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent fringilla quis tincidunt felis sagittis eget tempus euismod. Ante ipsum primis vestibulum.</blockquote>
-
-										</div>
-									</section>
-
-								<!-- Code -->
-									<section>
-										<header>
-											<h3>Code</h3>
-										</header>
-										<div class="content">
-
-											<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
+html {
+    scroll-behavior: smooth;
 }
 
-print 'It took ' + i + ' iterations to sort the deck.';
-</code></pre>
-
-										</div>
-									</section>
-
-								<!-- Icons -->
-									<section>
-										<header>
-											<h3>Icons</h3>
-										</header>
-										<div class="content">
-
-											<h4>Style #1</h4>
-											<ul class="icons">
-												<li><a href="#" class="icon brands style1 fa-twitter"><span class="label">Twitter</span></a></li>
-												<li><a href="#" class="icon brands style1 fa-facebook-f"><span class="label">Facebook</span></a></li>
-												<li><a href="#" class="icon brands style1 fa-instagram"><span class="label">Instagram</span></a></li>
-												<li><a href="#" class="icon brands style1 fa-github"><span class="label">Github</span></a></li>
-												<li><a href="#" class="icon brands style1 fa-dribbble"><span class="label">Dribbble</span></a></li>
-											</ul>
-
-											<h4>Style #2</h4>
-											<ul class="icons">
-												<li><a href="#" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-												<li><a href="#" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
-												<li><a href="#" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-												<li><a href="#" class="icon brands style2 fa-github"><span class="label">Github</span></a></li>
-												<li><a href="#" class="icon brands style2 fa-dribbble"><span class="label">Dribbble</span></a></li>
-											</ul>
-
-										</div>
-									</section>
-
-								<!-- Buttons -->
-									<section>
-										<header>
-											<h3>Buttons</h3>
-										</header>
-										<div class="content">
-
-											<ul class="actions">
-												<li><a href="#" class="button primary">Primary</a></li>
-												<li><a href="#" class="button">Default</a></li>
-											</ul>
-											<ul class="actions">
-												<li><a href="#" class="button primary large">Large</a></li>
-												<li><a href="#" class="button">Default</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-											</ul>
-											<ul class="actions fit">
-												<li><a href="#" class="button primary fit">Fit</a></li>
-												<li><a href="#" class="button fit">Fit</a></li>
-												<li><a href="#" class="button primary fit">Fit</a></li>
-												<li><a href="#" class="button fit">Fit</a></li>
-											</ul>
-											<ul class="actions fit small">
-												<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-												<li><a href="#" class="button fit small">Fit + Small</a></li>
-												<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-												<li><a href="#" class="button fit small">Fit + Small</a></li>
-											</ul>
-											<ul class="actions">
-												<li><a href="#" class="button primary icon solid fa-search">Icon</a></li>
-												<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-											</ul>
-											<ul class="actions">
-												<li><span class="button primary disabled">Primary</span></li>
-												<li><span class="button disabled">Default</span></li>
-											</ul>
-
-										</div>
-									</section>
-
-								<!-- Actions -->
-									<section>
-										<header>
-											<h3>Actions</h3>
-										</header>
-										<div class="content">
-
-											<h4>Default</h4>
-											<ul class="actions">
-												<li><a href="#" class="button primary">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-											</ul>
-
-											<h4>Small</h4>
-											<ul class="actions small">
-												<li><a href="#" class="button primary small">Small</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-											</ul>
-
-											<h4>Stacked</h4>
-											<ul class="actions stacked">
-												<li><a href="#" class="button primary">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-											</ul>
-
-											<h4>Stacked + Fit</h4>
-											<ul class="actions stacked">
-												<li><a href="#" class="button primary fit">Default</a></li>
-												<li><a href="#" class="button fit">Default</a></li>
-											</ul>
-
-										</div>
-									</section>
-
-								<!-- Form -->
-									<section>
-										<header>
-											<h3>Form</h3>
-										</header>
-										<div class="content">
-
-											<form method="post" action="#">
-												<div class="fields">
-													<div class="field half">
-														<label for="name">Name</label>
-														<input type="text" name="name" id="name" value="" />
-													</div>
-													<div class="field half">
-														<label for="email">Email</label>
-														<input type="email" name="email" id="email" value="" />
-													</div>
-													<div class="field">
-														<label for="department">Department</label>
-														<select name="department" id="department">
-															<option value="">- Category -</option>
-															<option value="1">Manufacturing</option>
-															<option value="2">Shipping</option>
-															<option value="3">Administration</option>
-															<option value="4">Human Resources</option>
-														</select>
-													</div>
-													<div class="field third">
-														<input type="radio" id="priority-low" name="priority" checked />
-														<label for="priority-low">Low Priority</label>
-													</div>
-													<div class="field third">
-														<input type="radio" id="priority-normal" name="priority" />
-														<label for="priority-normal">Normal Priority</label>
-													</div>
-													<div class="field third">
-														<input type="radio" id="priority-high" name="priority" />
-														<label for="priority-high">High Priority</label>
-													</div>
-													<div class="field">
-														<label for="message">Message</label>
-														<textarea name="message" id="message" rows="6"></textarea>
-													</div>
-													<div class="field half">
-														<input type="checkbox" id="copy" name="copy" />
-														<label for="copy">Email me a copy of this message</label>
-													</div>
-													<div class="field half">
-														<input type="checkbox" id="human" name="human" checked />
-														<label for="human">I am a human and not a robot</label>
-													</div>
-												</div>
-												<ul class="actions">
-													<li><input type="submit" name="submit" id="submit" value="Send Message" /></li>
-												</ul>
-											</form>
-
-										</div>
-									</section>
-
-								<!-- Table -->
-									<section>
-										<header>
-											<h3>Table</h3>
-										</header>
-										<div class="content">
-
-											<h4>Default</h4>
-											<div class="table-wrapper">
-												<table>
-													<thead>
-														<tr>
-															<th>Name</th>
-															<th>Description</th>
-															<th>Price</th>
-														</tr>
-													</thead>
-													<tbody>
-														<tr>
-															<td>Item 1</td>
-															<td>Ante turpis integer aliquet porttitor.</td>
-															<td>29.99</td>
-														</tr>
-														<tr>
-															<td>Item 2</td>
-															<td>Vis ac commodo adipiscing arcu aliquet.</td>
-															<td>19.99</td>
-														</tr>
-														<tr>
-															<td>Item 3</td>
-															<td> Morbi faucibus arcu accumsan lorem.</td>
-															<td>29.99</td>
-														</tr>
-														<tr>
-															<td>Item 4</td>
-															<td>Vitae integer tempus condimentum.</td>
-															<td>19.99</td>
-														</tr>
-														<tr>
-															<td>Item 5</td>
-															<td>Ante turpis integer aliquet porttitor.</td>
-															<td>29.99</td>
-														</tr>
-													</tbody>
-													<tfoot>
-														<tr>
-															<td colspan="2"></td>
-															<td>100.00</td>
-														</tr>
-													</tfoot>
-												</table>
-											</div>
-
-											<h4>Alternate</h4>
-											<div class="table-wrapper">
-												<table class="alt">
-													<thead>
-														<tr>
-															<th>Name</th>
-															<th>Description</th>
-															<th>Price</th>
-														</tr>
-													</thead>
-													<tbody>
-														<tr>
-															<td>Item 1</td>
-															<td>Ante turpis integer aliquet porttitor.</td>
-															<td>29.99</td>
-														</tr>
-														<tr>
-															<td>Item 2</td>
-															<td>Vis ac commodo adipiscing arcu aliquet.</td>
-															<td>19.99</td>
-														</tr>
-														<tr>
-															<td>Item 3</td>
-															<td> Morbi faucibus arcu accumsan lorem.</td>
-															<td>29.99</td>
-														</tr>
-														<tr>
-															<td>Item 4</td>
-															<td>Vitae integer tempus condimentum.</td>
-															<td>19.99</td>
-														</tr>
-														<tr>
-															<td>Item 5</td>
-															<td>Ante turpis integer aliquet porttitor.</td>
-															<td>29.99</td>
-														</tr>
-													</tbody>
-													<tfoot>
-														<tr>
-															<td colspan="2"></td>
-															<td>100.00</td>
-														</tr>
-													</tfoot>
-												</table>
-											</div>
-
-										</div>
-									</section>
-
-								<!-- Images -->
-									<section>
-										<header>
-											<h3>Images</h3>
-										</header>
-										<div class="content">
-
-											<h4>Fit</h4>
-											<span class="image fit"><img src="images/banner.jpg" alt="" /></span>
-
-											<h4>Left</h4>
-											<p><span class="image left"><img src="images/pic01.jpg" alt="" /></span>Lorem ipsum dolor sit accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Vestibulum ante ipsum primis in faucibus magna blandit adipiscing eu felis iaculis volutpat lorem ipsum dolor sit amet dolor consequat.</p>
-
-											<h4>Right</h4>
-											<p><span class="image right"><img src="images/pic02.jpg" alt="" /></span>Lorem ipsum dolor sit accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Vestibulum ante ipsum primis in faucibus magna blandit adipiscing eu felis iaculis volutpat lorem ipsum dolor sit amet dolor consequat.</p>
-
-										</div>
-									</section>
-
-								<!-- Box -->
-									<section>
-										<header>
-											<h3>Box</h3>
-										</header>
-										<div class="content">
-
-											<div class="box">
-												<p>Felis sagittis eget tempus primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Magna sed etiam ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus lorem ipsum dolor sit amet nullam.</p>
-											</div>
-
-										</div>
-									</section>
-
-							</div>
-
-
-						</div>
-					</section>
-
-				<!-- Modifiers -->
-					<section class="wrapper style1 align-center" id="reference">
-						<div class="inner">
-							<h2>Elements Reference</h2>
-							<p>Oh, and this: a handy reference to all the modifiers supported by various elements.</p>
-							<div class="index align-left">
-
-								<!-- Banner -->
-									<section id="reference-banner">
-										<header>
-											<h3>Banner</h3>
-										</header>
-										<div class="content">
-
-											<h4>HTML</h4>
-<pre><code>&lt;section class="banner style<em>(N)</em> <em>(optional modifiers)</em>"&gt;
-  &lt;div class="content"&gt;
-    <em>(content)</em>
-  &lt;/div&gt;
-  &lt;div class="image"&gt;
-    &lt;img src="<em>(image URL)</em>" alt="Alternate text" /&gt;
-  &lt;/div&gt;
-&lt;/section&gt;</code></pre>
-
-											<hr />
-
-											<!-- style1 -->
-												<section>
-													<h4><code>banner style1</code></h4>
-													<p>A 50/50 vertical split between content and an image. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Shows content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Shows content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style2 -->
-												<section>
-													<h4><code>banner style2</code></h4>
-													<p>Boxed-in content set against an image background, and attached to either side of the screen or centered. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Attaches the content box to the left edge of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-center</code></td>
-																	<td>Places the content box in the center of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Attaches the content box to the right edge of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style3 -->
-												<section>
-													<h4><code>banner style3</code></h4>
-													<p>An image within a circular frame placed to the side of content. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Places the content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Places the content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-up</code></td>
-																	<td>Fades image up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-down</code></td>
-																	<td>Fades image down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-left</code></td>
-																	<td>Fades image left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-right</code></td>
-																	<td>Fades image right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-up</code></td>
-																	<td>Fades image up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-down</code></td>
-																	<td>Fades image down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-left</code></td>
-																	<td>Fades image left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-right</code></td>
-																	<td>Fades image right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style4 -->
-												<section>
-													<h4><code>banner style4</code></h4>
-													<p>An image within a phone-shaped frame placed to the side of content. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>iphone</code></td>
-																	<td>Uses iPhone styling for image frame.</td>
-																</tr>
-																<tr>
-																	<td><code>android</code></td>
-																	<td>Uses Android styling for image frame.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Places the content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Places the content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-up</code></td>
-																	<td>Fades image up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-down</code></td>
-																	<td>Fades image down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-left</code></td>
-																	<td>Fades image left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-right</code></td>
-																	<td>Fades image right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-up</code></td>
-																	<td>Fades image up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-down</code></td>
-																	<td>Fades image down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-left</code></td>
-																	<td>Fades image left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-right</code></td>
-																	<td>Fades image right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style5 -->
-												<section>
-													<h4><code>banner style5</code></h4>
-													<p>Content set directly against an image background. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-										</div>
-									</section>
-
-								<!-- Spotlight -->
-									<section id="reference-spotlight">
-										<header>
-											<h3>Spotlight</h3>
-										</header>
-										<div class="content">
-
-											<h4>HTML</h4>
-<pre><code>&lt;section class="spotlight style<em>(N)</em> <em>(optional modifiers)</em>"&gt;
-  &lt;div class="content"&gt;
-    <em>(content)</em>
-  &lt;/div&gt;
-  &lt;div class="image"&gt;
-    &lt;img src="<em>(image URL)</em>" alt="Alternate text" /&gt;
-  &lt;/div&gt;
-&lt;/section&gt;</code></pre>
-
-											<hr />
-
-											<!-- style1 -->
-												<section>
-													<h4><code>spotlight style1</code></h4>
-													<p>A 30/70 (or 70/30, depending on orientation) vertical split between content and an image. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Shows content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Shows content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style2 -->
-												<section>
-													<h4><code>spotlight style2</code></h4>
-													<p>An image within a circular frame placed to the side of content. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Places the content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Places the content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-up</code></td>
-																	<td>Fades image up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-down</code></td>
-																	<td>Fades image down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-left</code></td>
-																	<td>Fades image left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-right</code></td>
-																	<td>Fades image right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-up</code></td>
-																	<td>Fades image up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-down</code></td>
-																	<td>Fades image down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-left</code></td>
-																	<td>Fades image left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-right</code></td>
-																	<td>Fades image right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style3 -->
-												<section>
-													<h4><code>spotlight style3</code></h4>
-													<p>An image within a phone-shaped frame placed to the side of content. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Places the content on the left, image on the right.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Places the content on the right, image on the left.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-up</code></td>
-																	<td>Fades image up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-down</code></td>
-																	<td>Fades image down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-left</code></td>
-																	<td>Fades image left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-right</code></td>
-																	<td>Fades image right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-up</code></td>
-																	<td>Fades image up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-down</code></td>
-																	<td>Fades image down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-left</code></td>
-																	<td>Fades image left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-right</code></td>
-																	<td>Fades image right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style4 -->
-												<section>
-													<h4><code>spotlight style4</code></h4>
-													<p>Boxed-in content set against an image background, and attached to either side of the screen or centered. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>halfscreen</code></td>
-																	<td>Fills half the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Attaches the content box to the left edge of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-center</code></td>
-																	<td>Places the content box in the center of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Attaches the content box to the right edge of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style5 -->
-												<section>
-													<h4><code>spotlight style5</code></h4>
-													<p>Boxed-in content set against an image background. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>fullscreen</code></td>
-																	<td>Fills the height of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>halfscreen</code></td>
-																	<td>Fills half the height of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>orient-left</code></td>
-																	<td>Places the content box on the left of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-center</code></td>
-																	<td>Places the content box in the center of the screen.</td>
-																</tr>
-																<tr>
-																	<td><code>orient-right</code></td>
-																	<td>Places the content box on the right side of the screen.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>content-align-left</code></td>
-																	<td>Left-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-center</code></td>
-																	<td>Center-aligns content.</td>
-																</tr>
-																<tr>
-																	<td><code>content-align-right</code></td>
-																	<td>Right-aligns content.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>image-position-left</code></td>
-																	<td>Left-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-center</code></td>
-																	<td>Center-positions image.</td>
-																</tr>
-																<tr>
-																	<td><code>image-position-right</code></td>
-																	<td>Right-positions image.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-up</code></td>
-																	<td>Fades content up on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-down</code></td>
-																	<td>Fades content down on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-left</code></td>
-																	<td>Fades content left on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-right</code></td>
-																	<td>Fades content right on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-content-fade-in</code></td>
-																	<td>Fades in content on page load.</td>
-																</tr>
-																<tr>
-																	<td><code>onload-image-fade-in</code></td>
-																	<td>Fades in image on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-up</code></td>
-																	<td>Fades content up on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-down</code></td>
-																	<td>Fades content down on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-left</code></td>
-																	<td>Fades content left on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-right</code></td>
-																	<td>Fades content right on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-content-fade-in</code></td>
-																	<td>Fades in content on page scroll.</td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-image-fade-in</code></td>
-																	<td>Fades in image on page scroll.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>invert</code></td>
-																	<td>Inverts the color scheme.</td>
-																</tr>
-																<tr>
-																	<td><code>color1</code></td>
-																	<td>Uses background color #1.</td>
-																</tr>
-																<tr>
-																	<td><code>color2</code></td>
-																	<td>Uses background color #2.</td>
-																</tr>
-																<tr>
-																	<td><code>color3</code></td>
-																	<td>Uses background color #3.</td>
-																</tr>
-																<tr>
-																	<td><code>color4</code></td>
-																	<td>Uses background color #4.</td>
-																</tr>
-																<tr>
-																	<td><code>color5</code></td>
-																	<td>Uses background color #5.</td>
-																</tr>
-																<tr>
-																	<td><code>color6</code></td>
-																	<td>Uses background color #6.</td>
-																</tr>
-																<tr>
-																	<td><code>color7</code></td>
-																	<td>Uses background color #7.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-										</div>
-									</section>
-
-								<!-- Gallery -->
-									<section id="reference-gallery">
-										<header>
-											<h3>Gallery</h3>
-										</header>
-										<div class="content">
-
-											<h4>HTML</h4>
-<pre><code>&lt;div class="gallery style<em>(N)</em> <em>(optional modifiers)</em>"&gt;
-  &lt;article&gt;
-    &lt;a href="<em>(full image URL)</em>" class="image"&gt;
-      &lt;img src="<em>(thumbnail image URL)</em>" alt="Alternate text" /&gt;
-    &lt;/a&gt;
-    &lt;div class="caption"&gt;
-      <em>(caption)</em>
-    &lt;/div&gt;
-  &lt;/article&gt;
-  &lt;article&gt;
-    &lt;a href="<em>(full image URL)</em>" class="image"&gt;
-      &lt;img src="<em>(thumbnail image URL)</em>" alt="Alternate text" /&gt;
-    &lt;/a&gt;
-    &lt;div class="caption"&gt;
-      <em>(caption)</em>
-    &lt;/div&gt;
-  &lt;/article&gt;
-  &lt;article&gt;
-    &lt;a href="<em>(full image URL)</em>" class="image"&gt;
-      &lt;img src="<em>(thumbnail image URL)</em>" alt="Alternate text" /&gt;
-    &lt;/a&gt;
-    &lt;div class="caption"&gt;
-      <em>(caption)</em>
-    &lt;/div&gt;
-  &lt;/article&gt;
-  <em>...</em>
-&lt;/div&gt;</code></pre>
-
-											<hr />
-
-											<!-- style1 -->
-												<section>
-													<h4><code>gallery style1</code></h4>
-													<p>A grid of thumbnails with optional lightbox support. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>small</code></td>
-																	<td>Uses small thumbnails.</td>
-																</tr>
-																<tr>
-																	<td><code>medium</code></td>
-																	<td>Uses medium thumbnails.</td>
-																</tr>
-																<tr>
-																	<td><code>big</code></td>
-																	<td>Uses big thumbnails.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>lightbox</code></td>
-																	<td>Enables lightbox behavior.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-fade-in</code></td>
-																	<td>Fades in thumbnails on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-fade-in</code></td>
-																	<td>Fades in thumbnails on page scroll.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style2 -->
-												<section>
-													<h4><code>gallery style2</code></h4>
-													<p>A carousel of thumbnails with optional lightbox support. Supports these modifiers:</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>small</code></td>
-																	<td>Uses small thumbnails.</td>
-																</tr>
-																<tr>
-																	<td><code>medium</code></td>
-																	<td>Uses medium thumbnails.</td>
-																</tr>
-																<tr>
-																	<td><code>big</code></td>
-																	<td>Uses big thumbnails.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>lightbox</code></td>
-																	<td>Enables lightbox behavior.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-fade-in</code></td>
-																	<td>Fades in thumbnails on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-fade-in</code></td>
-																	<td>Fades in thumbnails on page scroll.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-										</div>
-									</section>
-
-								<!-- Items -->
-									<section id="reference-items">
-										<header>
-											<h3>Items</h3>
-										</header>
-										<div class="content">
-
-											<h4>HTML</h4>
-<pre><code>&lt;div class="items style<em>(N)</em> <em>(size modifier)</em> <em>(optional modifiers)</em>"&gt;
-  &lt;section&gt;
-    <em>(content)</em>
-  &lt;/section&gt;
-  &lt;section&gt;
-    <em>(content)</em>
-  &lt;/section&gt;
-  &lt;section&gt;
-    <em>(content)</em>
-  &lt;/section&gt;
-  &lt;section&gt;
-    <em>(content)</em>
-  &lt;/section&gt;
-  <em>...</em>
-&lt;/div&gt;</code></pre>
-
-											<hr />
-
-											<!-- style1 -->
-												<section>
-													<h4><code>items style1</code></h4>
-													<p>A grid of items separated by borders.</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>small</code></td>
-																	<td>Uses small items.</td>
-																</tr>
-																<tr>
-																	<td><code>medium</code></td>
-																	<td>Uses medium items.</td>
-																</tr>
-																<tr>
-																	<td><code>big</code></td>
-																	<td>Uses big items.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-fade-in</code></td>
-																	<td>Fades in items on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-fade-in</code></td>
-																	<td>Fades in items on page scroll.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style2 -->
-												<section>
-													<h4><code>items style2</code></h4>
-													<p>An outlined grid of items separated by borders.</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>small</code></td>
-																	<td>Uses small items.</td>
-																</tr>
-																<tr>
-																	<td><code>medium</code></td>
-																	<td>Uses medium items.</td>
-																</tr>
-																<tr>
-																	<td><code>big</code></td>
-																	<td>Uses big items.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-fade-in</code></td>
-																	<td>Fades in items on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-fade-in</code></td>
-																	<td>Fades in items on page scroll.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-											<hr />
-
-											<!-- style3 -->
-												<section>
-													<h4><code>items style3</code></h4>
-													<p>A borderless grid of items.</p>
-
-													<div class="table-wrapper">
-														<table class="alt uniform fixed">
-															<tbody>
-																<tr>
-																	<td><code>small</code></td>
-																	<td>Uses small items.</td>
-																</tr>
-																<tr>
-																	<td><code>medium</code></td>
-																	<td>Uses medium items.</td>
-																</tr>
-																<tr>
-																	<td><code>big</code></td>
-																	<td>Uses big items.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onload-fade-in</code></td>
-																	<td>Fades in items on page load.</td>
-																</tr>
-																<tr class="alt">
-																	<td colspan="2"></td>
-																</tr>
-																<tr>
-																	<td><code>onscroll-fade-in</code></td>
-																	<td>Fades in items on page scroll.</td>
-																</tr>
-															</tbody>
-														</table>
-													</div>
-												</section>
-
-										</div>
-									</section>
-
-								<!-- Wrapper -->
-									<section id="reference-wrapper">
-										<header>
-											<h3>Wrapper</h3>
-										</header>
-										<div class="content">
-
-											<h4>HTML</h4>
-<pre><code>&lt;div class="wrapper <em>(optional modifiers)</em>"&gt;
-  <em>(content)</em>
-&lt;/div&gt;</code></pre>
-
-											<h4>Modifiers</h4>
-
-											<div class="table-wrapper">
-												<table class="alt uniform fixed">
-													<tbody>
-														<tr>
-															<td><code>invert</code></td>
-															<td>Inverts the color scheme.</td>
-														</tr>
-														<tr>
-															<td><code>color1</code></td>
-															<td>Uses background color #1.</td>
-														</tr>
-														<tr>
-															<td><code>color2</code></td>
-															<td>Uses background color #2.</td>
-														</tr>
-														<tr>
-															<td><code>color3</code></td>
-															<td>Uses background color #3.</td>
-														</tr>
-														<tr>
-															<td><code>color4</code></td>
-															<td>Uses background color #4.</td>
-														</tr>
-														<tr>
-															<td><code>color5</code></td>
-															<td>Uses background color #5.</td>
-														</tr>
-														<tr>
-															<td><code>color6</code></td>
-															<td>Uses background color #6.</td>
-														</tr>
-														<tr>
-															<td><code>color7</code></td>
-															<td>Uses background color #7.</td>
-														</tr>
-													</tbody>
-												</table>
-											</div>
-
-										</div>
-									</section>
-
-							</div>
-
-
-						</div>
-					</section>
-
-				<!-- Footer -->
-					<footer class="wrapper style1 align-center">
-						<div class="inner">
-							<ul class="icons">
-								<li><a href="#" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								<li><a href="#" class="icon style2 fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-							<p>&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-						</div>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-		<!-- Note: Only needed for demo purposes. Delete for production sites. -->
-			<script src="assets/js/demo.js"></script>
-
-	</body>
+body {
+    margin: 0;
+    background: #f5f3ed;
+    color: #28352f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 29, 24, 0.48),
+            rgba(15, 29, 24, 0.62)
+        ),
+        url('./image/bisesh-gurung-DWZtqyxYU4s-unsplash-1-scaled.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 1050px;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-label {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #d6e4d9;
+}
+
+.hero-overlay h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 8vw, 100px);
+    line-height: 1.05;
+    font-weight: 600;
+    margin: 0 0 25px;
+    letter-spacing: -2px;
+}
+
+.hero-overlay h2 {
+    font-size: clamp(19px, 3vw, 28px);
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero-overlay p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #e1e8e2;
+}
+
+.hero-line {
+    width: 70px;
+    height: 2px;
+    background: #c5d7c6;
+    margin: 30px auto;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 35px;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 2;
+    animation: float 2s ease-in-out infinite;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+/* MAIN ARTICLE */
+
+.main-content {
+    max-width: 1100px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    padding: 85px 50px;
+    background: #fffefa;
+    box-shadow: 0 10px 50px rgba(35, 48, 39, 0.05);
+}
+
+/* INTRODUCTION */
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    font-family: 'Rufina', serif-didone;
+    font-size: 24px;
+    line-height: 1.75;
+    color: #35473c;
+    text-align: left;
+}
+
+.intro::first-letter {
+    float: left;
+    font-size: 80px;
+    line-height: 0.95;
+    padding: 8px 10px 0 0;
+    color: #649BB3;
+}
+
+/* PARAGRAPHS */
+
+.main-content p {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    font-family: 'Rufina', serif-didone;
+    text-align: left;
+    font-size: 24px;
+    line-height: 1.95;
+    color: #505b53;
+}
+
+/* SECTION DIVIDERS */
+
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 75px auto;
+    max-width: 600px;
+}
+
+.section-divider::before,
+.section-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #cbd6ca;
+}
+
+.section-divider span {
+    color: #829985;
+    font-size: 18px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    max-width: 850px;
+    margin: 75px auto 30px;
+    text-align: left;
+}
+
+.section-heading .eyebrow {
+    color: #7CACBF;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    line-height: 1.25;
+    color: #7CACBF;
+    margin: 0;
+}
+
+/* QUOTE */
+
+.highlight-quote {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 35px 40px;
+    background: #7CACBF;
+    border-left: 4px solid #388DB0;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.6;
+    font-style: italic;
+    color: #ffffff;
+}
+
+/* STORYMAP */
+
+.embed-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 45px auto 65px;
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(34, 49, 39, 0.12);
+}
+
+.embed-container iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+/* FLOURISH */
+
+.flourish-embed {
+    width: 100%;
+    max-width: 700px;
+    margin: 55px auto;
+}
+
+/* DATAWRAPPER */
+
+.datawrapper-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 55px auto;
+    padding: 25px;
+    background: #f5f6f1;
+    border-radius: 6px;
+}
+
+.datawrapper-container iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+/* CLOSING SECTION */
+
+.closing-section {
+    max-width: 850px;
+    margin: 85px auto 20px;
+    padding: 45px 40px;
+    background: #7CACBF;
+    color: white;
+    text-align: center;
+     animation: float 4s ease-in-out infinite;
+}
+
+.closing-section p {
+    color: #FFFFFF;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.closing-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 0 0 25px;
+    color: white;
+}
+    <!-- RESPONSIVE CSS -->
+
+<style>
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .hero-overlay h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-label {
+        letter-spacing: 3px;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 55px 22px;
+    }
+
+    .intro {
+        font-size: 19px;
+    }
+
+    .main-content p {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .section-heading {
+        margin-top: 55px;
+    }
+
+    .highlight-quote {
+        padding: 25px;
+        font-size: 21px;
+    }
+
+    .embed-container iframe {
+        min-height: 600px;
+    }
+
+    .datawrapper-container {
+        padding: 12px;
+    }
+
+    .closing-section {
+        padding: 35px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-overlay h1 {
+        font-size: 43px;
+    }
+
+    .hero-overlay h2 {
+        font-size: 19px;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-divider {
+        margin: 50px auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-overlay">
+
+        <div class="hero-label">
+            P3107 ~ Strathclyde University
+        </div>
+
+        <h1>WOMEN HOLD UP HALF THE SKY</h1>
+
+        <div class="hero-line"></div>
+
+        <h2>Female Pioneers in the World of Mountaineering</h2>
+
+
+    </div>
+
+    <div class="scroll-indicator">
+        ↓ &nbsp; Scroll for more
+    </div>
+
+</section>
+
+<main class="main-content">
+
+<!-- INTRODUCTION -->
+
+<div class="intro">
+<p>Fifty years ago, Junko Tabei achieved a feat that would inspire women across the globe. On 16 May 1975, the Japanese mountaineer became the first woman to successfully summit Mount Everest, the world's highest mountain, standing at 8,848 metres. Among a predominantly male climbing expedition, Tabei had made history, challenging perceptions of what women could achieve and opening the door for generations of female mountaineers to follow.</p>
+
+<p>
+Yet the story of women in high-altitude mountaineering began long before Tabei's triumphant ascent. Nearly two centuries earlier, women were already pushing boundaries and challenging the conventions of their time. Among them were three pioneering relatives: Elizabeth, Jane and Mary Parminter, who became the first recorded women to successfully summit a mountain above 3,000 metres, Mount Buet. Their achievement helped demonstrate that the mountains were not exclusively a man's domain. They were among the women who laid the foundations for those who would follow. The map below traces the journeys of some of these pioneering female mountaineers, highlighting just how far back this remarkable history stretches.
+</p>
+</div>
+
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- STORYMAP -->
+
+<div class="section-heading">
+    <h2>Tracing the Footsteps</h2>
+</div>
+
+<div class="embed-container">
+    <iframe
+        src="https://uploads.knightlab.com/storymapjs/9793fe36883d807e86f2bd657f29703c/ella-tettey-journalism/index.html"
+        height="800"
+        title="Women in Mountaineering StoryMap">
+    </iframe>
+</div>
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- CLOTHING SECTION -->
+
+<div class="section-heading">
+    <h2>Climbing Mountains in a Man's World</h2>
+</div>
+
+<p>
+Reaching the summit was only one of the challenges these women faced. Beyond the physical demands of mountaineering, they had to contend with widespread scepticism about women's capabilities, restrictive societal expectations and, perhaps surprisingly, some rather impractical climbing attire. For many early female mountaineers, dressing appropriately for an expedition was not simply a matter of practicality. Women were expected to maintain standards of dress and appearance, even in the most demanding environments. The result was clothing that could make an already formidable ascent considerably more difficult.
+</p>
+
+<p>
+Consider Henriette d'Angeville, the second woman to summit Mont Blanc. Unwilling to abandon the fashions of her time, she undertook her expedition wearing a remarkable 7kg petticoat over woollen men's pantaloons, finished with a feather boa. Similarly, Lucy Walker, the first woman to summit the Matterhorn, favoured a long white dress for her ascent, reflecting the societal expectations placed upon women even in the mountains.
+</p>
+
+<p>
+The comparison below between Henriette d'Angeville in 1818 and Margarita Monero in 2025 illustrates just how dramatically mountaineering equipment and clothing have evolved. Even the tools of the trade tell a story: d'Angeville's ice axe bears little resemblance to the lightweight, purpose-designed equipment used by modern climbers.
+</p>
+
+<!-- FLOURISH PHOTO SLIDER -->
+
+<div class="flourish-embed flourish-photo-slider"
+     data-src="visualisation/31091411">
+
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+
+    <noscript>
+        <img
+            src="https://public.flourish.studio/visualisation/31091411/thumbnail"
+            width="100%"
+            alt="Comparison of historical and modern mountaineering clothing">
+    </noscript>
+
+</div>
+
+<p>
+The additional weight of clothing and equipment worn by early female pioneers could have added approximately 10 to 12kg to their expeditions. Today, mountaineering equipment is designed with safety and weight in mind, with relatively little distinction between the equipment used by male and female climbers.
+</p>
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- STATISTICS SECTION -->
+
+<div class="section-heading">
+    <h2>Has the Gender Gap Narrowed?</h2>
+</div>
+
+<p>
+Half a century after Junko Tabei's historic ascent, Mount Everest has become increasingly commercialised, with hundreds of successful summits recorded in many climbing seasons. More men and women than ever before are pursuing the ambition of reaching the world's highest peak.
+</p>
+
+<p>
+With growing participation in mountaineering, we would reasonably expect the gender gap on Everest to be narrowing. However, data sourced from the Himalayan Database suggests a more complicated picture. Although the number of women successfully summiting Everest has increased, the proportion of female climbers relative to their male counterparts has not followed the same trajectory. Despite an additional 63 women successfully reaching the summit in 2025, the gender ratio continues to move in the wrong direction.
+</p>
+
+<p>
+Since Tabei's historic achievement, women have continued to make their mark on Everest. Yet, when considering the overall number of successful summits, women still account for less than a quarter. Fifty years on, this is a striking reminder that individual achievements, however extraordinary, do not automatically translate into equality of representation.
+</p>
+
+<!-- DATAWRAPPER CHART -->
+
+<div class="datawrapper-container">
+
+    <iframe
+        title="Total Number of Male and Female Successful Summits on Mount Everest"
+        aria-label="Small multiple pie chart"
+        src="https://datawrapper.dwcdn.net/kwBjP/1/"
+        scrolling="no"
+        height="376"
+        frameborder="0"
+        data-external="1">
+    </iframe>
+
+</div>
+
+<p>
+These figures reinforce why visibility matters. Representation has the power to challenge assumptions. When women see others like themselves reaching the summit, they are more likely to believe that they can do so too. Every successful ascent helps to challenge the perception that mountaineering is a predominantly male pursuit, creating opportunities and inspiration for those who follow.
+</p>
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- SHERPA SECTION -->
+
+<div class="section-heading">
+    <h2>Recognising Every Climber</h2>
+</div>
+
+<p>
+One important consideration when interpreting these figures is the inclusion of Sherpa climbers. The dataset used in this analysis includes Sherpas where they are recorded, although the figures may not represent the full number involved, particularly where individuals have gone undocumented.
+</p>
+
+<p>
+It is important that these achievements are not overlooked. Sherpa climbers are an integral part of Himalayan mountaineering, and their contributions to successful expeditions deserve recognition alongside those of every other climber. It was particularly striking to discover datasets that excluded Sherpas from recorded summit achievements altogether. Their experiences and accomplishments are an essential part of the history of mountaineering and should not be written out of it.
+</p>
+
+<!-- HIGHLIGHTED QUOTE -->
+
+<div class="highlight-quote">
+To every girl and woman reading this: the mountains have never belonged to one gender, and neither do the dreams that take us towards them.
+</div>
+
+<!-- CONCLUSION -->
+
+<div class="section-heading">
+    <h2>The Next Generation of Pioneers</h2>
+</div>
+
+<p>
+Think of the women who came before us. Women who climbed in cumbersome clothing, faced disbelief and challenged expectations at every turn. Women who stood at the foot of mountains that society told them they could never climb, and chose to climb them anyway. From the Parminter relatives to Junko Tabei, each generation has helped make the path a little wider for the next.
+</p>
+
+<p>
+Their achievements remind us that progress begins when someone dares to challenge what is considered possible. But their legacy should not simply be measured by the summits they reached; it should be measured by the women they inspired to begin their own journeys.
+</p>
+
+<p>
+So seek out those who encourage you. Find your fellow adventurers. Whether your mountain is Everest or an entirely different challenge, you deserve the opportunity to reach your own summit.
+</p>
+
+<!-- FINAL MESSAGE -->
+
+<div class="closing-section">
+
+    <h2>The next fifty years belong to the women who dare to reach higher.</h2>
+
+    <p>
+    We have spent centuries proving that women belong on the mountains. Now it is time to make sure the next generation never has to prove it at all.
+    </p>
+
+    <p>
+    Let's keep climbing, keep celebrating one another and keep changing the statistics.
+    </p>
+
+</div>
+
+</main>
+
+
+
+</body>
 </html>

@@ -1035,7 +1035,13 @@ body {
     }
 
 }
+.nav-menu {
+    display: none;
+}
 
+.nav-menu[style*="display: block"] {
+    display: block !important;
+}
 
 
 </style>
@@ -1471,46 +1477,15 @@ updateProgress();
 
 /* FLOATING NAVIGATION */
 
-document.addEventListener('DOMContentLoaded', function() {
+const button = document.getElementById('navToggle');
+const menu = document.getElementById('navMenu');
 
-    const floatingNav = document.querySelector('.floating-nav');
-    const navToggle = document.getElementById('navToggle');
-    const navLinks = document.querySelectorAll('.nav-menu a');
+button.addEventListener('click', function() {
 
-    if (!floatingNav || !navToggle) {
-        console.error('Navigation elements not found!');
-        return;
-    }
+    console.log("CONTENTS BUTTON CLICKED!");
 
-    navToggle.addEventListener('click', function() {
-
-        const isOpen = floatingNav.classList.toggle('open');
-
-        navToggle.setAttribute('aria-expanded', isOpen);
-
-    });
-
-    navLinks.forEach(function(link) {
-
-        link.addEventListener('click', function() {
-
-            floatingNav.classList.remove('open');
-            navToggle.setAttribute('aria-expanded', 'false');
-
-        });
-
-    });
-
-    document.addEventListener('click', function(event) {
-
-        if (!floatingNav.contains(event.target)) {
-
-            floatingNav.classList.remove('open');
-            navToggle.setAttribute('aria-expanded', 'false');
-
-        }
-
-    });
+    menu.style.display =
+        menu.style.display === 'block' ? 'none' : 'block';
 
 });
 

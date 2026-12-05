@@ -557,26 +557,32 @@ body {
 .nav-menu {
     position: absolute;
     top: 60px;
-    left: 0
+    left: 0;
     right: auto;
+
     width: 290px;
     padding: 25px;
+
     background: #fffefa;
+    opacity: 1;
+    visibility: hidden;
+
     border: 1px solid #e4e9df;
     border-radius: 12px;
+
     box-shadow: 0 15px 45px rgba(25,42,34,0.17);
 
-    opacity: 0;
-    visibility: hidden;
     transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
 
-    transition: all 0.3s ease;
+    z-index: 10000;
+    pointer-events: none;
 }
-
 .floating-nav.open .nav-menu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+    pointer-events: auto;
 }
 
 .nav-menu-heading {
@@ -628,7 +634,15 @@ body {
         width: min(290px, calc(100vw - 30px));
     }
 }
+.floating-nav {
+    z-index: 10000;
+}
 
+.nav-menu a {
+    position: relative;
+    z-index: 10001;
+    cursor: pointer;
+}
 
 </style>
 </head>

@@ -709,26 +709,31 @@ body {
 }
 
 
-/* =================================
-   EDITORIAL CHART FRAMES
-================================= */
+
+/* SAFE ARTICLE VISIBILITY */
+
+.reveal,
+.chart-reveal,
+.reveal-enabled .reveal,
+.reveal-enabled .chart-reveal {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+/* Keep smooth hover effects */
 
 .flourish-embed,
 #datawrapper-vis-TyyMY {
-    background: #fffefa;
-    border: 1px solid #e7e9e1;
-    border-radius: 12px;
-    padding: 18px;
-    margin: 55px auto;
-    box-shadow: 0 8px 30px rgba(35,48,39,0.055);
-    transition: box-shadow 0.3s ease,
-                transform 0.3s ease;
+    transition: box-shadow 0.3s ease;
 }
 
-.flourish-embed:hover,
-#datawrapper-vis-TyyMY:hover {
-    box-shadow: 0 14px 38px rgba(35,48,39,0.10);
-    transform: translateY(-3px);
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
 }
 
 

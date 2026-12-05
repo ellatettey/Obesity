@@ -997,6 +997,147 @@ body {
     box-sizing: border-box;
 }
 
+/* =================================
+   HEALTHY HABITS CARD
+================================= */
+
+.habits-card {
+    max-width: 850px;
+    margin: 65px auto;
+    background: #f4f6f0;
+    border: 1px solid #dce5dc;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(35,48,39,0.05);
+}
+
+/* HEADER */
+
+.habits-header {
+    padding: 35px 35px 25px;
+    background: #263d38;
+    text-align: left;
+}
+
+.habits-eyebrow {
+    color: #b7d2d5;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+.habits-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 500;
+    color: #fffefa;
+    margin: 0 0 10px;
+}
+
+.habits-header p {
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+    color: #dce7df !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+/* HABIT LIST */
+
+.habits-list {
+    list-style: none;
+    padding: 10px 35px;
+    margin: 0;
+}
+
+.habits-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 21px 0;
+    border-bottom: 1px solid #dce5dc;
+}
+
+.habits-list li:last-child {
+    border-bottom: none;
+}
+
+.habit-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: #dce8dc;
+    border-radius: 50%;
+    color: #638a7b;
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+.habits-list strong {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #35473c;
+    margin-bottom: 5px;
+}
+
+.habits-list li p {
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 13px !important;
+    line-height: 1.75 !important;
+    color: #68766c !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+/* FOOTER */
+
+.habits-footer {
+    background: #e7eee7;
+    padding: 18px;
+    text-align: center;
+    color: #688879;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .habits-card {
+        margin: 40px auto;
+    }
+
+    .habits-header {
+        padding: 27px 22px;
+    }
+
+    .habits-list {
+        padding: 8px 22px;
+    }
+
+    .habits-list li {
+        gap: 12px;
+        padding: 18px 0;
+    }
+
+    .habits-footer {
+        font-size: 8px;
+        line-height: 1.7;
+    }
+
+}
+
 
 
 </style>
@@ -1256,31 +1397,90 @@ Addressing obesity will require more than simply encouraging individuals to exer
 <p>However, meaningful change can also begin with the habits we establish in our everyday lives. So, dear reader, I shall leave you with a few simple reminders. Sometimes, the most effective changes begin with returning to the basics: </p>
 <!-- HIGHLIGHTED QUOTE -->
 
-<div class="highlight-quote">
-Healthy habits to build into everyday life 
-Healthy habits to build into everyday life: 
 
-Aim for around 10,000 steps a day, adjusting your target to your individual circumstances and fitness level. 
-✦ Aim for around 10,000 steps a day, adjusting your target to your individual circumstances and fitness level. 
+<!-- HEALTHY HABITS CHECKLIST -->
 
-Eat at least five portions of fruit and vegetables daily. 
-✦ Eat at least five portions of fruit and vegetables daily. 
+<div class="habits-card">
 
-Stay hydrated throughout the day, with water intake adjusted to your individual needs. 
-✦ Stay hydrated throughout the day, with water intake adjusted to your individual needs. 
+    <div class="habits-header">
+        <div class="habits-eyebrow">
+            SMALL CHANGES · LASTING IMPACT
+        </div>
 
-Aim for 7 - 9 hours of quality sleep each night. 
-✦ Aim for 7 - 9 hours of quality sleep each night. 
+        <h3>Healthy Habits for Everyday Life</h3>
 
-Spend time outdoors daily, even if only for a few minutes. 
-✦ Spend time outdoors daily, even if only for a few minutes. 
+        <p>
+            Simple steps towards a healthier,
+            more balanced lifestyle.
+        </p>
+    </div>
 
-Incorporate regular physical activity into your weekly routine. 
-✦ Incorporate regular physical activity into your weekly routine. 
+    <ul class="habits-list">
 
-Aim for a balanced, varied diet rather than relying on restrictive eating habits. 
-✦ Aim for a balanced, varied diet rather than relying on restrictive eating habits. 
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Stay active</strong>
+                <p>Aim for around 10,000 steps a day, adjusting your target to your individual circumstances and fitness level.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Eat more fruit and vegetables</strong>
+                <p>Aim for at least five portions every day.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Stay hydrated</strong>
+                <p>Drink water regularly throughout the day, according to your individual needs.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Prioritise sleep</strong>
+                <p>Aim for 7–9 hours of quality sleep each night.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Spend time outdoors</strong>
+                <p>Make time outside each day, even if only for a few minutes.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Move regularly</strong>
+                <p>Incorporate regular physical activity into your weekly routine.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="habit-icon">✦</span>
+            <div>
+                <strong>Choose a balanced diet</strong>
+                <p>Enjoy a varied diet rather than relying on restrictive eating habits.</p>
+            </div>
+        </li>
+
+    </ul>
+
+    <div class="habits-footer">
+        ✦ &nbsp; CONSISTENCY MATTERS MORE THAN PERFECTION
+    </div>
+
 </div>
+
 
 
 <p>

@@ -31,16 +31,19 @@ body {
     line-height: 1.85;
 }
 
-/* HERO SECTION */
+/* =================================
+   HERO SECTION — EDITORIAL DESIGN
+================================= */
 
 .hero {
     min-height: 100vh;
     width: 100%;
-
-    background-image:
+    background:
         linear-gradient(
-            rgba(15, 29, 24, 0.48),
-            rgba(15, 29, 24, 0.62)
+            120deg,
+            rgba(16, 34, 29, 0.78),
+            rgba(16, 34, 29, 0.35),
+            rgba(16, 34, 29, 0.72)
         ),
         url('./image/Muckbang-Background.png');
 
@@ -53,91 +56,158 @@ body {
     justify-content: center;
 
     position: relative;
+    overflow: hidden;
     text-align: center;
     padding: 40px 20px;
+
+    animation: heroZoom 12s ease-in-out infinite alternate;
 }
 
 .hero-overlay {
     position: relative;
     z-index: 1;
     color: white;
-    max-width: 1050px;
-    animation: fadeIn 1.5s ease;
+    max-width: 1100px;
+    animation: heroReveal 1.4s ease both;
 }
 
 .hero-label {
+    display: inline-block;
     text-transform: uppercase;
     letter-spacing: 5px;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
-    margin-bottom: 25px;
+    margin-bottom: 35px;
     color: #d6e4d9;
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 12px 22px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(5px);
 }
 
 .hero-overlay h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(48px, 8vw, 100px);
-    line-height: 1.05;
-    font-weight: 600;
-    margin: 0 0 25px;
+    font-size: clamp(48px, 8vw, 105px);
+    line-height: 1.08;
+    font-weight: 500;
+    margin: 0 auto 25px;
     letter-spacing: -2px;
-}
-
-.hero-overlay h2 {
-    font-size: clamp(19px, 3vw, 28px);
-    font-weight: 400;
-    letter-spacing: 1px;
-    margin-bottom: 15px;
-}
-
-.hero-overlay p {
-    font-size: 16px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #e1e8e2;
+    max-width: 1000px;
+    text-shadow: 0 5px 30px rgba(0,0,0,0.2);
 }
 
 .hero-line {
-    width: 70px;
+    width: 75px;
     height: 2px;
-    background: #c5d7c6;
-    margin: 30px auto;
+    background: #a9c8b2;
+    margin: 35px auto;
+    animation: lineReveal 1.5s ease 0.5s both;
+}
+
+.hero-overlay h2 {
+    font-size: clamp(17px, 2.5vw, 25px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    color: #e3ebe4;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 30px;
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: all 0.35s ease;
+    background: rgba(255,255,255,0.08);
+}
+
+.hero-button:hover {
+    background: #dce8dc;
+    color: #263d38;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
 }
 
 .scroll-indicator {
     position: absolute;
     bottom: 35px;
     color: white;
-    font-size: 11px;
+    font-size: 10px;
     letter-spacing: 3px;
     text-transform: uppercase;
     z-index: 2;
-    animation: float 2s ease-in-out infinite;
+    opacity: 0.8;
+    animation: float 2.5s ease-in-out infinite;
 }
 
-/* ANIMATIONS */
+/* HERO ANIMATIONS */
 
-@keyframes fadeIn {
+@keyframes heroReveal {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(35px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
+@keyframes heroZoom {
+    from { background-size: 100% auto; }
+    to { background-size: 110% auto; }
+}
+
+@keyframes lineReveal {
+    from { width: 0; opacity: 0; }
+    to { width: 75px; opacity: 1; }
+}
+
 @keyframes float {
-    0%, 100% {
-        transform: translateY(0);
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+}
+
+/* MOBILE HERO */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 85vh;
+        animation: none;
     }
 
-    50% {
-        transform: translateY(8px);
+    .hero-overlay h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-label {
+        letter-spacing: 2px;
+        font-size: 9px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .hero,
+    .hero-overlay,
+    .hero-line,
+    .scroll-indicator {
+        animation: none !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 /* MAIN ARTICLE */
 
 .main-content {
@@ -316,7 +386,7 @@ body {
     margin: 0 0 25px;
     color: white;
 }
-    <!-- RESPONSIVE CSS -->
+    /* RESPONSIVE CSS */
 
 <style>
 
@@ -409,17 +479,28 @@ body {
     <div class="hero-overlay">
 
         <div class="hero-label">
-            P3107 ~ Strathclyde University
+            P3107 &nbsp; | &nbsp; Strathclyde University
         </div>
 
-        <h1>THE RISING EPIDEMIC OF OBESITY</h1>
+        <h1>
+            THE RISING<br>
+            EPIDEMIC OF OBESITY
+        </h1>
 
         <div class="hero-line"></div>
+         <h2>
+            A Global Investigation Into Obesity
+        </h2>
 
-        <h2>A Global Investigation Into Obesity</h2>
-
+        <a href="#article" class="hero-button">
+            Explore the investigation
+            <span>↓</span>
+        </a>
 
     </div>
+
+    <div class="scroll-indicator">
+        SCROLL TO DISCOVER &nbsp; 
 
     <div class="scroll-indicator">
         ↓ &nbsp; Scroll for more
@@ -427,7 +508,7 @@ body {
 
 </section>
 
-<main class="main-content">
+<main class="main-content" id="article">
 
 <!-- INTRODUCTION -->
 

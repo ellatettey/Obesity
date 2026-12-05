@@ -644,6 +644,174 @@ body {
     cursor: pointer;
 }
 
+/* =================================
+   EDITORIAL SCROLL REVEALS
+================================= */
+
+/* Only hide elements when JavaScript is working */
+
+.reveal-enabled .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-enabled .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slightly different animation for charts */
+
+.reveal-enabled .chart-reveal {
+    opacity: 0;
+    transform: translateY(35px) scale(0.98);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.reveal-enabled .chart-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+
+/* =================================
+   NUMBERED SECTION HEADINGS
+================================= */
+
+.main-content {
+    counter-reset: chapter;
+}
+
+.section-heading {
+    counter-increment: chapter;
+    position: relative;
+}
+
+.section-heading h2 {
+    position: relative;
+    padding-top: 17px;
+}
+
+.section-heading h2::before {
+    content: "CHAPTER 0" counter(chapter);
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #829985;
+    margin-bottom: 13px;
+}
+
+
+/* =================================
+   EDITORIAL CHART FRAMES
+================================= */
+
+.flourish-embed,
+#datawrapper-vis-TyyMY {
+    background: #fffefa;
+    border: 1px solid #e7e9e1;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 55px auto;
+    box-shadow: 0 8px 30px rgba(35,48,39,0.055);
+    transition: box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+.flourish-embed:hover,
+#datawrapper-vis-TyyMY:hover {
+    box-shadow: 0 14px 38px rgba(35,48,39,0.10);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   STATISTIC HIGHLIGHT CARDS
+================================= */
+
+.finding-card {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 35px;
+    background: #edf2ed;
+    border-radius: 12px;
+    border-left: 4px solid #7CACBF;
+}
+
+.finding-card-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #7195a1;
+    margin-bottom: 12px;
+}
+
+.finding-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #35473c;
+    margin: 0 0 12px;
+}
+
+.finding-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+    color: #58675d;
+}
+
+
+/* =================================
+   MOBILE ADJUSTMENTS
+================================= */
+
+@media (max-width: 600px) {
+
+    .finding-card {
+        padding: 25px;
+        margin: 35px auto;
+    }
+
+    .finding-card h3 {
+        font-size: 23px;
+    }
+
+    .flourish-embed,
+    #datawrapper-vis-TyyMY {
+        padding: 10px;
+        margin: 35px auto;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal-enabled .reveal,
+    .reveal-enabled .chart-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .flourish-embed,
+    #datawrapper-vis-TyyMY {
+        transition: none;
+    }
+
+}
+
 </style>
 </head>
 
@@ -757,6 +925,26 @@ These countries provide an interesting comparison, displaying contrasting dietar
 
 <p>
 Despite these differences, all three countries demonstrate a similar underlying pattern: average adult BMI has increased over time.</p>
+    
+<!-- COUNTRY COMPARISON HIGHLIGHT -->
+
+<div class="finding-card reveal">
+
+    <div class="finding-card-label">
+        KEY FINDING · COUNTRY COMPARISON
+    </div>
+
+    <h3>Three countries. Three different weight categories.</h3>
+
+    <p>
+        Egypt sits within the obese category, the United Kingdom
+        occupies the overweight category, while Portugal remains
+        within the healthy weight category. Yet all three reveal
+        a broader upward trend in average adult BMI.
+    </p>
+
+</div>
+
 
     <p>But why?</p>
     <p>Despite these differences, all three countries demonstrate a similar underlying pattern: average adult BMI has increased over time. </p>
@@ -938,6 +1126,69 @@ document.addEventListener('keydown', function(event) {
     }
 
 });
+    
+/* =================================
+   ARTICLE SCROLL ANIMATIONS
+================================= */
+
+document.documentElement.classList.add('reveal-enabled');
+
+const revealElements = document.querySelectorAll(
+    '.intro, .section-heading, .highlight-quote, .closing-section'
+);
+
+const chartElements = document.querySelectorAll(
+    '.flourish-embed, #datawrapper-vis-TyyMY'
+);
+
+// Add animation classes
+
+revealElements.forEach(function(element) {
+    element.classList.add('reveal');
+});
+
+chartElements.forEach(function(element) {
+    element.classList.add('chart-reveal');
+});
+
+// Reveal elements as they enter the screen
+
+if ('IntersectionObserver' in window) {
+
+    const revealObserver = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add('is-visible');
+
+                revealObserver.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    document.querySelectorAll('.reveal, .chart-reveal')
+        .forEach(function(element) {
+            revealObserver.observe(element);
+        });
+
+} else {
+
+    // Fallback for older browsers
+
+    document.querySelectorAll('.reveal, .chart-reveal')
+        .forEach(function(element) {
+            element.classList.add('is-visible');
+        });
+
+}
+
 </script>
 </body>
 </html>

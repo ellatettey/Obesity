@@ -843,5 +843,77 @@ Let’s collectively curb this rising trend.</p>
 
 
 
+/* =================================
+   READING PROGRESS
+================================= */
+
+const progressFill = document.getElementById('progressFill');
+
+function updateProgress() {
+
+    const scrollTop = window.scrollY;
+
+    const scrollHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+    const progress = scrollHeight > 0
+        ? (scrollTop / scrollHeight) * 100
+        : 0;
+
+    progressFill.style.width = progress + '%';
+}
+
+window.addEventListener('scroll', updateProgress, {
+    passive: true
+});
+
+updateProgress();
+
+
+/* =================================
+   FLOATING NAVIGATION
+================================= */
+
+const floatingNav = document.querySelector('.floating-nav');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.querySelectorAll('.nav-menu a');
+
+function closeNavigation() {
+    floatingNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+}
+
+navToggle.addEventListener('click', function() {
+
+    const isOpen = floatingNav.classList.toggle('open');
+
+    navToggle.setAttribute('aria-expanded', isOpen);
+
+});
+
+navLinks.forEach(function(link) {
+
+    link.addEventListener('click', function() {
+        closeNavigation();
+    });
+
+});
+
+document.addEventListener('click', function(event) {
+
+    if (!floatingNav.contains(event.target)) {
+        closeNavigation();
+    }
+
+});
+
+document.addEventListener('keydown', function(event) {
+
+    if (event.key === 'Escape') {
+        closeNavigation();
+    }
+
+});
+
 </body>
 </html>

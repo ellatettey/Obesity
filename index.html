@@ -942,6 +942,62 @@ body {
     }
 
 }
+    
+/* =================================
+   GRAND FINALE - POSITION FIX
+================================= */
+
+.main-content .grand-finale {
+    display: block;
+    text-align: center;
+}
+
+/* Keep all conclusion content centred */
+
+.grand-finale .finale-content {
+    width: 100%;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* Override the general article paragraph styling */
+
+.main-content .grand-finale p.finale-message,
+.main-content .grand-finale p.finale-thankyou {
+    width: 100%;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    float: none;
+}
+
+/* Keep heading properly centred */
+
+.main-content .grand-finale h2 {
+    width: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Prevent footer items from overlapping */
+
+.grand-finale .finale-bottom {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+
+/* Prevent unexpected inherited positioning */
+
+.grand-finale * {
+    box-sizing: border-box;
+}
+
+
 
 </style>
 </head>

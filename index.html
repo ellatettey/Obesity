@@ -1,17 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* =================================
-   HERO SECTION — EDITORIAL DESIGN
-================================= */
+<title>THE GLOBAL EPIDEMIC OF OBESITY</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f5f3ed;
+    color: #28352f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+/* HERO SECTION */
 
 .hero {
     min-height: 100vh;
     width: 100%;
-    background:
+
+    background-image:
         linear-gradient(
-            120deg,
-            rgba(16, 34, 29, 0.78),
-            rgba(16, 34, 29, 0.35),
-            rgba(16, 34, 29, 0.72)
+            rgba(15, 29, 24, 0.48),
+            rgba(15, 29, 24, 0.62)
         ),
         url('./image/Muckbang-Background.png');
 
@@ -24,133 +53,281 @@
     justify-content: center;
 
     position: relative;
-    overflow: hidden;
     text-align: center;
     padding: 40px 20px;
-
-    animation: heroZoom 12s ease-in-out infinite alternate;
 }
 
 .hero-overlay {
     position: relative;
     z-index: 1;
     color: white;
-    max-width: 1100px;
-    animation: heroReveal 1.4s ease both;
+    max-width: 1050px;
+    animation: fadeIn 1.5s ease;
 }
 
 .hero-label {
-    display: inline-block;
     text-transform: uppercase;
     letter-spacing: 5px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
-    margin-bottom: 35px;
+    margin-bottom: 25px;
     color: #d6e4d9;
-    border: 1px solid rgba(255,255,255,0.35);
-    padding: 12px 22px;
-    border-radius: 50px;
-    background: rgba(255,255,255,0.07);
-    backdrop-filter: blur(5px);
 }
 
 .hero-overlay h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(48px, 8vw, 105px);
-    line-height: 1.08;
-    font-weight: 500;
-    margin: 0 auto 25px;
+    font-size: clamp(48px, 8vw, 100px);
+    line-height: 1.05;
+    font-weight: 600;
+    margin: 0 0 25px;
     letter-spacing: -2px;
-    max-width: 1000px;
-    text-shadow: 0 5px 30px rgba(0,0,0,0.2);
-}
-
-.hero-line {
-    width: 75px;
-    height: 2px;
-    background: #a9c8b2;
-    margin: 35px auto;
-    animation: lineReveal 1.5s ease 0.5s both;
 }
 
 .hero-overlay h2 {
-    font-size: clamp(17px, 2.5vw, 25px);
+    font-size: clamp(19px, 3vw, 28px);
     font-weight: 400;
-    letter-spacing: 2px;
-    margin-bottom: 35px;
-    color: #e3ebe4;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
 }
 
-.hero-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 15px 30px;
-    border: 1px solid rgba(255,255,255,0.65);
-    border-radius: 50px;
-    color: white;
-    text-decoration: none;
+.hero-overlay p {
+    font-size: 16px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    font-size: 11px;
-    letter-spacing: 2px;
-    font-weight: 600;
-    transition: all 0.35s ease;
-    background: rgba(255,255,255,0.08);
+    color: #e1e8e2;
 }
 
-.hero-button:hover {
-    background: #dce8dc;
-    color: #263d38;
-    transform: translateY(-4px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+.hero-line {
+    width: 70px;
+    height: 2px;
+    background: #c5d7c6;
+    margin: 30px auto;
 }
 
 .scroll-indicator {
     position: absolute;
     bottom: 35px;
     color: white;
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 3px;
     text-transform: uppercase;
     z-index: 2;
-    opacity: 0.8;
-    animation: float 2.5s ease-in-out infinite;
+    animation: float 2s ease-in-out infinite;
 }
 
-/* HERO ANIMATIONS */
+/* ANIMATIONS */
 
-@keyframes heroReveal {
+@keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(35px);
+        transform: translateY(25px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
-@keyframes heroZoom {
-    from { background-size: 100% auto; }
-    to { background-size: 110% auto; }
-}
-
-@keyframes lineReveal {
-    from { width: 0; opacity: 0; }
-    to { width: 75px; opacity: 1; }
-}
-
 @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(8px); }
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+/* MAIN ARTICLE */
+
+.main-content {
+    max-width: 1100px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    padding: 85px 50px;
+    background: #fffefa;
+    box-shadow: 0 10px 50px rgba(35, 48, 39, 0.05);
 }
 
-/* MOBILE HERO */
+/* INTRODUCTION */
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    font-family: 'Rufina', serif-didone;
+    font-size: 24px;
+    line-height: 1.75;
+    color: #35473c;
+    text-align: left;
+}
+
+.intro::first-letter {
+    float: left;
+    font-size: 80px;
+    line-height: 0.95;
+    padding: 8px 10px 0 0;
+    color: #649BB3;
+}
+
+/* PARAGRAPHS */
+
+.main-content p {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    font-family: 'Rufina', serif-didone;
+    text-align: left;
+    font-size: 24px;
+    line-height: 1.95;
+    color: #505b53;
+}
+
+/* SECTION DIVIDERS */
+
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 75px auto;
+    max-width: 600px;
+}
+
+.section-divider::before,
+.section-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #cbd6ca;
+}
+
+.section-divider span {
+    color: #829985;
+    font-size: 18px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    max-width: 850px;
+    margin: 75px auto 30px;
+    text-align: left;
+}
+
+.section-heading .eyebrow {
+    color: #7CACBF;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    line-height: 1.25;
+    color: #7CACBF;
+    margin: 0;
+}
+
+/* QUOTE */
+
+.highlight-quote {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 35px 40px;
+    background: #7CACBF;
+    border-left: 4px solid #388DB0;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.6;
+    font-style: italic;
+    color: #ffffff;
+}
+
+/* STORYMAP */
+
+.embed-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 45px auto 65px;
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(34, 49, 39, 0.12);
+}
+
+.embed-container iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+/* FLOURISH */
+
+.flourish-embed {
+    width: 100%;
+    max-width: 700px;
+    margin: 55px auto;
+}
+
+/* DATAWRAPPER */
+
+.datawrapper-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 55px auto;
+    padding: 25px;
+    background: #f5f6f1;
+    border-radius: 6px;
+}
+
+.datawrapper-container iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+/* CLOSING SECTION */
+
+.closing-section {
+    max-width: 850px;
+    margin: 85px auto 20px;
+    padding: 45px 40px;
+    background: #7CACBF;
+    color: white;
+    text-align: center;
+     animation: float 4s ease-in-out infinite;
+}
+
+.closing-section p {
+    color: #FFFFFF;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.closing-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 0 0 25px;
+    color: white;
+}
+    <!-- RESPONSIVE CSS -->
+
+<style>
 
 @media (max-width: 768px) {
+
+    body {
+        font-size: 16px;
+    }
+
     .hero {
         min-height: 85vh;
-        animation: none;
     }
 
     .hero-overlay h1 {
@@ -158,53 +335,248 @@
     }
 
     .hero-label {
-        letter-spacing: 2px;
-        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 55px 22px;
+    }
+
+    .intro {
+        font-size: 19px;
+    }
+
+    .main-content p {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .section-heading {
+        margin-top: 55px;
+    }
+
+    .highlight-quote {
+        padding: 25px;
+        font-size: 21px;
+    }
+
+    .embed-container iframe {
+        min-height: 600px;
+    }
+
+    .datawrapper-container {
+        padding: 12px;
+    }
+
+    .closing-section {
+        padding: 35px 22px;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .hero,
-    .hero-overlay,
-    .hero-line,
-    .scroll-indicator {
-        animation: none !important;
+@media (max-width: 480px) {
+
+    .hero-overlay h1 {
+        font-size: 43px;
     }
 
-    html {
-        scroll-behavior: auto;
+    .hero-overlay h2 {
+        font-size: 19px;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-divider {
+        margin: 50px auto;
     }
 }
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
 
 <section class="hero">
 
     <div class="hero-overlay">
 
         <div class="hero-label">
-            P3107 &nbsp; | &nbsp; Strathclyde University
+            P3107 ~ Strathclyde University
         </div>
 
-        <h1>
-            THE RISING<br>
-            EPIDEMIC OF OBESITY
-        </h1>
+        <h1>THE RISING EPIDEMIC OF OBESITY</h1>
 
         <div class="hero-line"></div>
 
-        <h2>
-            A Global Investigation Into Obesity
-        </h2>
+        <h2>A Global Investigation Into Obesity</h2>
 
-        <a href="#article" class="hero-button">
-            Explore the investigation
-            <span>↓</span>
-        </a>
 
     </div>
 
     <div class="scroll-indicator">
-        SCROLL TO DISCOVER &nbsp; ↓
+        ↓ &nbsp; Scroll for more
     </div>
 
 </section>
-/* RESPONSIVE CSS */
+
+<main class="main-content">
+
+<!-- INTRODUCTION -->
+
+<div class="intro">
+<p>Obesity is becoming one of the defining public health challenges of this century. Across continents, healthcare systems are facing increasing pressure as populations are growing heavier. Yet, in an era increasingly characterised by fitness culture, a rather contradictory reality is emerging...while our awareness of healthy living continues to grow, so too does the global prevalence of obesity. But just how widespread is this phenomenon? What can the differences between national diets and lifestyles tell us about the changing health of our global population?</p>
+</div>
+
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- STORYMAP -->
+
+<div class="section-heading">
+    <h2>A World Growing Heavier</h2>
+    <p>The World Health Organisation (WHO) has repeatedly highlighted the growing prevalence of obesity as a major international health concern. One of the most widely used measures for monitoring this trend is Body Mass Index (BMI), calculated by dividing an individual's weight in kilograms by the square of their height in metres. </p>
+    <p>Although BMI has become an internationally recognised indicator of weight categories, it is not without its limitations. It does not distinguish between muscle and fat mass or account for differences in body composition. Nevertheless, when applied across large populations, it provides a useful means of identifying broad changes in weight distribution over time. The map below illustrates these changes across the globe. Using internationally collected BMI statistics, it reveals a striking upward trend in average adult BMI across many countries.</p>
+</div>
+ <div class="flourish-embed flourish-map" data-src="visualisation/31108972"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31108972/thumbnail" width="100%" alt="map visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31108972"><a href="https://public.flourish.studio/visualisation/31108972/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31108972/visualisation.json?ref=embed-script</a></div>
+<p>One particularly concerning observation is the gradual darkening of the map. Countries increasingly shaded in deep maroon indicate populations with average BMI values within the obesity range. What was once a concern concentrated in particular regions is becoming an increasingly widespread international issue.</p>
+<p>The United Kingdom is particularly interesting. Its average adult BMI has been steadily increasing and, by 2024, closely approaches the threshold of obesity. This raises important questions about the long-term implications for national health and the pressure that an increasingly overweight population could place on healthcare services. </p>
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- CLOTHING SECTION -->
+
+<div class="section-heading">
+    <h2>Three Countries, Three Categories</h2>
+    <p>Global averages reveal the scale of the issue, but they do not necessarily explain it. To explore the possible factors behind these differences, I have selected three countries for closer examination: Egypt, the United Kingdom and Portugal. </p>
+<div style="min-height:479px" id="datawrapper-vis-TyyMY"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/TyyMY/embed.js" charset="utf-8" data-target="#datawrapper-vis-TyyMY"></script><noscript><img src="https://datawrapper.dwcdn.net/TyyMY/full.png" alt="Average Adult BMI in Egypt, UK, and Portugal (Line chart)" /></noscript></div>
+</div>
+
+<p>
+These countries provide an interesting comparison, displaying contrasting dietary patterns and different average adult BMI levels. Egypt comfortably sits in the obese category, the United Kingdom occupies the overweight category, while Portugal has a comparatively lower average remaining in the healthy weight section. </p>
+
+<p>
+Despite these differences, all three countries demonstrate a similar underlying pattern: average adult BMI has increased over time.</p>
+
+    <p>But why?</p>
+    <p>Despite these differences, all three countries demonstrate a similar underlying pattern: average adult BMI has increased over time. </p>
+<p>The differences are striking. </p>
+
+<!-- FLOURISH PHOTO SLIDER -->
+
+     <div class="flourish-embed flourish-chart" data-src="visualisation/31125940"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31125940/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31125940"><a href="https://public.flourish.studio/visualisation/31125940/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31125940/visualisation.json?ref=embed-script</a></div>
+</div>
+
+</div>
+
+<p>
+Egypt's dietary profile reveals a particularly substantial contribution from sugars and sweeteners, accounting for more than two-thirds of the daily dietary composition represented in the dataset. This contrasts considerably with Portugal, whose dietary distribution appears markedly different. </p>
+<p>Perhaps more surprisingly, Portugal records the highest alcohol consumption of the three countries, despite having the lowest average BMI. </p>
+<p>Nevertheless, Portugal's broader dietary profile raises an interesting connection to the Mediterranean diet, traditionally characterised by vegetables, fruits, legumes, whole grains, fish and olive oil. The Mediterranean Diet has been widely associated with positive health outcomes. </p>
+
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- STATISTICS SECTION -->
+
+<div class="section-heading">
+    <h2>Beyond the Scales: Consequenes of Obesity</h2>
+</div>
+
+<p>
+Understanding the rise in BMI is important, but the real significance of this trend lies in its consequences. Obesity is not simply a matter of appearance or weight classification. It is a complex health condition associated with an increased risk of numerous non-communicable diseases, including type 2 diabetes, cardiovascular disease, certain cancers and kidney disease. </p>
+
+<p>
+These conditions can significantly affect life expectancy, quality of life and national healthcare expenditure. The implications become particularly apparent when examining the United Kingdom. The following bar chart illustrates the estimated annual number of deaths attributed to selected risk factors associated with conditions linked to obesity. </p>
+<div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31151516"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31151516/thumbnail" width="100%" alt="bar-chart-race visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31151516"><a href="https://public.flourish.studio/visualisation/31151516/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31151516/visualisation.json?ref=embed-script</a></div>
+
+</div>
+<p>
+While the data makes for uncomfortable reading, it reveals an important public health concern. The number of deaths attributed to cardiovascular-related risk factors fluctuates over the period examined, with a particularly notable increase in 2023, exceeding 130,000 deaths in the dataset. </p>
+
+
+
+
+<p>
+These figures reinforce why visibility matters. Representation has the power to challenge assumptions. When women see others like themselves reaching the summit, they are more likely to believe that they can do so too. Every successful ascent helps to challenge the perception that mountaineering is a predominantly male pursuit, creating opportunities and inspiration for those who follow.
+</p>
+    <p>This is a sobering statistic, particularly when considered alongside the gradual increase in the UK's average adult BMI. </p>
+<p>However, it is important to distinguish correlation from causation. An increase in cardiovascular-related deaths cannot automatically be attributed to rising obesity, as cardiovascular disease has numerous contributing factors. Nevertheless, the simultaneous trends reinforce the importance of investigating obesity as part of the wider public health picture. </p>
+<p>The consequences extend far beyond individual health. An increasingly unhealthy population can place substantial pressure on healthcare services, increase demand for long-term treatment and contribute to wider economic challenges. What initially appears to be an individual health concern can therefore develop into a national and international issue. </p>
+
+<div class="section-divider">
+    <span>✦</span>
+</div>
+
+<!-- SHERPA SECTION -->
+
+<div class="section-heading">
+    <h2>What Can Be Done?</h2>
+</div>
+
+<p>
+Having explored the data, one thing becomes increasingly apparent: obesity is not an isolated problem, nor is there a single explanation for its global rise. </p>
+
+<p>
+Addressing obesity will require more than simply encouraging individuals to exercise or eat less. Governments, healthcare providers, food manufacturers and communities all have a role to play in creating environments that make healthier choices more accessible and sustainable. </p>
+<p>However, meaningful change can also begin with the habits we establish in our everyday lives. So, dear reader, I shall leave you with a few simple reminders. Sometimes, the most effective changes begin with returning to the basics: </p>
+<!-- HIGHLIGHTED QUOTE -->
+
+<div class="highlight-quote">
+Healthy habits to build into everyday life 
+Healthy habits to build into everyday life: 
+
+Aim for around 10,000 steps a day, adjusting your target to your individual circumstances and fitness level. 
+✦ Aim for around 10,000 steps a day, adjusting your target to your individual circumstances and fitness level. 
+
+Eat at least five portions of fruit and vegetables daily. 
+✦ Eat at least five portions of fruit and vegetables daily. 
+
+Stay hydrated throughout the day, with water intake adjusted to your individual needs. 
+✦ Stay hydrated throughout the day, with water intake adjusted to your individual needs. 
+
+Aim for 7 - 9 hours of quality sleep each night. 
+✦ Aim for 7 - 9 hours of quality sleep each night. 
+
+Spend time outdoors daily, even if only for a few minutes. 
+✦ Spend time outdoors daily, even if only for a few minutes. 
+
+Incorporate regular physical activity into your weekly routine. 
+✦ Incorporate regular physical activity into your weekly routine. 
+
+Aim for a balanced, varied diet rather than relying on restrictive eating habits. 
+✦ Aim for a balanced, varied diet rather than relying on restrictive eating habits. 
+</div>
+
+
+<p>
+These habits may seem simple, but their cumulative impact can be significant.</p>
+
+<p>
+The global obesity epidemic is unlikely to disappear overnight.</p>
+
+<p>
+Let’s collectively curb this rising trend.</p>
+
+
+</div>
+
+</main>
+
+
+
+</body>
+</html>

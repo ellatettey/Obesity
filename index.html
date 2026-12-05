@@ -1237,6 +1237,52 @@ The global obesity epidemic is unlikely to disappear overnight.</p>
 Let’s collectively curb this rising trend.</p>
 </div>
 
+<!-- FINAL CLOSING EXPERIENCE -->
+
+<section class="grand-finale">
+
+    <div class="finale-decoration">✦</div>
+
+    <div class="finale-content">
+
+        <div class="finale-eyebrow">
+            THE END OF OUR INVESTIGATION
+        </div>
+
+        <h2>
+            A Healthier World<br>
+            Starts With Us.
+        </h2>
+
+        <div class="finale-divider"></div>
+
+        <p class="finale-message">
+            The global obesity epidemic is one of the
+            defining challenges of our time. Understanding
+            the data is only the beginning. Meaningful
+            progress depends on the choices we make,
+            the environments we create and the
+            changes we pursue together.
+        </p>
+
+        <p class="finale-thankyou">
+            Thank you for exploring this investigation.
+        </p>
+
+        <a href="#top" class="finale-button">
+            <span>RETURN TO THE BEGINNING</span>
+            <span class="finale-arrow">↑</span>
+        </a>
+
+    </div>
+
+    <div class="finale-bottom">
+        P3107 &nbsp; · &nbsp; STRATHCLYDE UNIVERSITY
+        <span>THE GLOBAL EPIDEMIC OF OBESITY</span>
+    </div>
+
+</section>
+
 </main>
 
 <script>
@@ -1460,6 +1506,229 @@ if ('IntersectionObserver' in window) {
     statisticNumbers.forEach(function(element) {
         animateStatistic(element);
     });
+
+}
+
+/* =================================
+   GRAND FINALE
+================================= */
+
+.grand-finale {
+    position: relative;
+    width: 100%;
+    min-height: 620px;
+    margin: 100px auto 0;
+    padding: 100px 30px 35px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 30%,
+            rgba(124,172,191,0.22),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #263d38,
+            #182b26
+        );
+
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* Decorative glow */
+
+.grand-finale::before {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.08);
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.grand-finale::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.045);
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.finale-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    margin: 0 auto;
+    animation: finaleReveal 1.2s ease both;
+}
+
+.finale-decoration {
+    color: #b7d2d5;
+    font-size: 30px;
+    margin-bottom: 25px;
+    animation: finaleFloat 4s ease-in-out infinite;
+}
+
+.finale-eyebrow {
+    color: #b7d2d5;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.finale-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #fffefa;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.finale-divider {
+    width: 65px;
+    height: 2px;
+    background: #7CACBF;
+    margin: 35px auto;
+}
+
+.finale-message {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.9;
+    color: #dce7df;
+    margin: 0 auto 25px;
+}
+
+.finale-thankyou {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #b7d2d5;
+    margin: 35px auto;
+}
+
+/* RETURN BUTTON */
+
+.finale-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 16px 26px;
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.finale-button:hover {
+    background: #dce8dc;
+    color: #263d38;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.finale-arrow {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.finale-button:hover .finale-arrow {
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.finale-bottom {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 25px;
+    margin-top: 90px;
+    color: #a9c0b1;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* ANIMATIONS */
+
+@keyframes finaleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes finaleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .grand-finale {
+        min-height: 580px;
+        padding: 75px 22px 25px;
+        margin-top: 65px;
+    }
+
+    .finale-message {
+        font-size: 16px;
+    }
+
+    .finale-bottom {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 65px;
+        font-size: 8px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .finale-content,
+    .finale-decoration {
+        animation: none;
+    }
+
+    .finale-button {
+        transition: none;
+    }
 
 }
 

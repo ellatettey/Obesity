@@ -1829,6 +1829,32 @@ if ('IntersectionObserver' in window) {
 }
 
 </script>
+<script>
+console.log("Navigation test starting...");
 
+const button = document.getElementById('navToggle');
+const menu = document.getElementById('navMenu');
+
+console.log("Button found:", button);
+console.log("Menu found:", menu);
+
+if (button && menu) {
+
+    button.addEventListener('click', function() {
+
+        console.log("BUTTON CLICKED!");
+
+        menu.style.display = 'block';
+
+        menu.style.backgroundColor = 'yellow';
+
+    });
+
+} else {
+
+    console.error("Navigation HTML elements could not be found!");
+
+}
+</script>
 </body>
 </html>

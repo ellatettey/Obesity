@@ -377,6 +377,132 @@ body {
 }
     /* RESPONSIVE CSS */
 
+/* =================================
+   STATISTIC CARDS
+================================= */
+
+.stat-grid {
+    max-width: 850px;
+    margin: 55px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: #263d38;
+    padding: 35px 28px;
+    border-radius: 12px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(38,61,56,0.16);
+}
+
+.stat-card::after {
+    content: "✦";
+    position: absolute;
+    right: 18px;
+    top: 12px;
+    font-size: 35px;
+    color: rgba(255,255,255,0.12);
+}
+
+.stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 55px);
+    line-height: 1.2;
+    color: #b7d2d5;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.stat-label {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #e2eae3;
+    letter-spacing: 0.5px;
+}
+
+.stat-caption {
+    margin-top: 15px;
+    font-size: 10px;
+    color: #b7c8bd;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* =================================
+   EDITORIAL PULL QUOTES
+================================= */
+
+.pull-quote {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 30px 40px;
+    border-left: 3px solid #7CACBF;
+    background: #f0f2ec;
+    border-radius: 0 10px 10px 0;
+}
+
+.pull-quote p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.55;
+    font-style: italic;
+    color: #35473c;
+    margin: 0;
+}
+
+.pull-quote-label {
+    margin-top: 18px;
+    color: #7CACBF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =================================
+   MOBILE ADJUSTMENTS
+================================= */
+
+@media (max-width: 600px) {
+
+    .stat-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin: 35px auto;
+    }
+
+    .stat-card {
+        padding: 28px;
+    }
+
+    .pull-quote {
+        padding: 25px;
+        margin: 40px auto;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .stat-card {
+        transition: none;
+    }
+
+}
+
 <style>
 
 @media (max-width: 768px) {
@@ -986,6 +1112,51 @@ Understanding the rise in BMI is important, but the real significance of this tr
 These conditions can significantly affect life expectancy, quality of life and national healthcare expenditure. The implications become particularly apparent when examining the United Kingdom. The following bar chart illustrates the estimated annual number of deaths attributed to selected risk factors associated with conditions linked to obesity. </p>
 <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31151516"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31151516/thumbnail" width="100%" alt="bar-chart-race visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31151516"><a href="https://public.flourish.studio/visualisation/31151516/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31151516/visualisation.json?ref=embed-script</a></div>
 
+<!-- OBESITY STATISTIC CARDS -->
+
+<div class="stat-grid">
+
+    <div class="stat-card">
+
+        <div class="stat-number"
+             data-target="3"
+             data-suffix="">
+            3
+        </div>
+
+        <div class="stat-label">
+            Countries examined in this investigation:
+            Egypt, the United Kingdom and Portugal.
+        </div>
+
+        <div class="stat-caption">
+            International comparison
+        </div>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-number"
+             data-target="130000"
+             data-suffix="+">
+            130,000+
+        </div>
+
+        <div class="stat-label">
+            Deaths exceeded this figure in the
+            cardiovascular-related risk factor dataset
+            for 2023.
+        </div>
+
+        <div class="stat-caption">
+            UK · 2023 · Dataset figure
+        </div>
+
+    </div>
+
+</div>
+
 </div>
 <p>
 While the data makes for uncomfortable reading, it reveals an important public health concern. The number of deaths attributed to cardiovascular-related risk factors fluctuates over the period examined, with a particularly notable increase in 2023, exceeding 130,000 deaths in the dataset. </p>
@@ -993,9 +1164,22 @@ While the data makes for uncomfortable reading, it reveals an important public h
 
 
 
-<p>
-These figures reinforce why visibility matters. Representation has the power to challenge assumptions. When women see others like themselves reaching the summit, they are more likely to believe that they can do so too. Every successful ascent helps to challenge the perception that mountaineering is a predominantly male pursuit, creating opportunities and inspiration for those who follow.
-</p>
+
+<div class="pull-quote">
+
+    <p>
+        "Obesity is not simply a matter of appearance
+        or weight classification. It is a complex
+        public health challenge with consequences
+        that extend far beyond the individual."
+    </p>
+
+    <div class="pull-quote-label">
+        The wider public health perspective
+    </div>
+
+</div>
+
     <p>This is a sobering statistic, particularly when considered alongside the gradual increase in the UK's average adult BMI. </p>
 <p>However, it is important to distinguish correlation from causation. An increase in cardiovascular-related deaths cannot automatically be attributed to rising obesity, as cardiovascular disease has numerous contributing factors. Nevertheless, the simultaneous trends reinforce the importance of investigating obesity as part of the wider public health picture. </p>
 <p>The consequences extend far beyond individual health. An increasingly unhealthy population can place substantial pressure on healthcare services, increase demand for long-term treatment and contribute to wider economic challenges. What initially appears to be an individual health concern can therefore develop into a national and international issue. </p>
@@ -1193,6 +1377,95 @@ if ('IntersectionObserver' in window) {
         });
 
 }
+    
+/* =================================
+   ANIMATED STATISTIC COUNTERS
+================================= */
+
+const statisticNumbers = document.querySelectorAll(
+    '.stat-number[data-target]'
+);
+
+function animateStatistic(element) {
+
+    const target = Number(element.dataset.target);
+    const suffix = element.dataset.suffix || '';
+
+    if (!Number.isFinite(target)) return;
+
+    // Respect reduced-motion preferences
+    if (window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+    ).matches) {
+
+        element.textContent =
+            target.toLocaleString('en-GB') + suffix;
+
+        return;
+    }
+
+    const duration = 1400;
+    const startTime = performance.now();
+
+    function updateNumber(currentTime) {
+
+        const elapsed = currentTime - startTime;
+
+        const progress = Math.min(elapsed / duration, 1);
+
+        // Smooth easing
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        const currentValue = Math.floor(target * eased);
+
+        element.textContent =
+            currentValue.toLocaleString('en-GB') + suffix;
+
+        if (progress < 1) {
+            requestAnimationFrame(updateNumber);
+        }
+
+    }
+
+    requestAnimationFrame(updateNumber);
+
+}
+
+if ('IntersectionObserver' in window) {
+
+    const statisticObserver = new IntersectionObserver(
+        function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+
+                    animateStatistic(entry.target);
+
+                    statisticObserver.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.5
+        }
+    );
+
+    statisticNumbers.forEach(function(element) {
+        statisticObserver.observe(element);
+    });
+
+} else {
+
+    statisticNumbers.forEach(function(element) {
+        animateStatistic(element);
+    });
+
+}
+
 
 </script>
 </body>

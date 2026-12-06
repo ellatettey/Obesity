@@ -166,6 +166,41 @@ body {
     50% { transform: translateY(8px); }
 }
 
+    
+/* SCROLL REVEAL ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slightly slower reveal for large visualisations */
+
+.embed-container.reveal,
+.flourish-embed.reveal,
+.datawrapper-container.reveal {
+    transition-duration: 1.1s;
+}
+
+/* Accessibility: respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.active {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
 /* MOBILE HERO */
 
 @media (max-width: 768px) {
@@ -1500,6 +1535,49 @@ if (button && menu) {
     console.error("Navigation HTML elements could not be found!");
 
 }
+
+/* SCROLL REVEAL OBSERVER */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const revealElements = document.querySelectorAll(`
+        .intro,
+        .section-heading,
+        .section-divider,
+        .main-content > p,
+        .embed-container,
+        .flourish-embed,
+        .datawrapper-container,
+        .highlight-quote,
+        .closing-section
+    `);
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("active");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    revealElements.forEach(element => {
+        element.classList.add("reveal");
+        observer.observe(element);
+    });
+
+});
+
 </script>
 </body>
 </html>

@@ -1379,34 +1379,6 @@ Let’s collectively curb this rising trend.</p>
 
 <script>
 
-/* =================================
-   READING PROGRESS
-================================= */
-
-const progressFill = document.getElementById('progressFill');
-
-function updateProgress() {
-
-    const scrollTop = window.scrollY;
-
-    const scrollHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-
-    const progress = scrollHeight > 0
-        ? (scrollTop / scrollHeight) * 100
-        : 0;
-
-    progressFill.style.width = progress + '%';
-}
-
-window.addEventListener('scroll', updateProgress, {
-    passive: true
-});
-
-updateProgress();
-
-
-
 
 /* FLOATING NAVIGATION */
 
@@ -1572,50 +1544,6 @@ if ('IntersectionObserver' in window) {
 
 }
 
-
-/* =================================
-   GRAND FINALE - REVISED
-================================= */
-
-.grand-finale {
-    position: relative;
-    width: 100%;
-    margin: 80px auto 0;
-    padding: 85px 30px 30px;
-    background: linear-gradient(145deg, #263d38, #182b26);
-    color: #fffefa;
-    text-align: center;
-    overflow: hidden;
-    border-radius: 12px;
-    box-sizing: border-box;
-}
-
-
-/* BUTTON */
-
-.grand-finale .finale-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 15px 25px;
-    border: 1px solid rgba(255,255,255,0.6);
-    border-radius: 50px;
-    color: white;
-    background: transparent;
-    text-decoration: none;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    transition: all 0.3s ease;
-}
-
-.grand-finale .finale-button:hover {
-    background: #dce8dc;
-    color: #263d38;
-    transform: translateY(-3px);
-}
 
 
 </script>
